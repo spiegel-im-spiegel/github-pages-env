@@ -1,0 +1,89 @@
+grid-columns: 5
+vertical-gap: 60
+
+Object A <-> Object B {
+  source-arrowhead: { #default
+    shape: triangle
+    style.filled: true
+  }
+  target-arrowhead: {
+    shape: triangle
+    style.filled: false
+  }
+}
+
+Object C -> Object D {
+  target-arrowhead.shape: arrow
+}
+
+Object E <-> Object F {
+  source-arrowhead: {
+    shape: diamond
+    style.filled: true
+  }
+  target-arrowhead: {
+    shape: diamond
+    style.filled: false
+  }
+}
+
+G: Object G
+G -> G0 {
+  target-arrowhead: {
+    shape: circle
+    style {
+      filled: true
+    }
+  }
+}
+G0.style.opacity: 0
+
+H: Object H
+H -> H0 {
+  target-arrowhead: {
+    shape: circle
+    style {
+      filled: false
+    }
+  }
+}
+H0.style.opacity: 0
+
+I: Object I
+I -> I0 {
+  target-arrowhead: {
+    shape: box
+    style {
+      filled: true
+    }
+  }
+}
+I0.style.opacity: 0
+
+J: Object J
+J -> J0 {
+  target-arrowhead: {
+    shape: box
+    style {
+      filled: false
+    }
+  }
+}
+J0.style.opacity: 0
+
+K: Object K
+K -> K0 {
+  target-arrowhead.shape: cross
+}
+K0.style.opacity: 0
+
+Object L <-> Object M {
+  source-arrowhead.shape: cf-one-required
+  target-arrowhead.shape: cf-many-required
+}
+
+Object N <-> Object O {
+  source-arrowhead.shape: cf-one
+  target-arrowhead.shape: cf-many
+}
+
