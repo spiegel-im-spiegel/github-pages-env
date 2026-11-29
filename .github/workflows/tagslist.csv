@@ -1,6 +1,6 @@
 tag,count,means
 "golang",443,"プログラミング言語 Go に関する話題で使うタグ"
-"tools",387,"ツールの紹介，使い方，導入手順，運用ノウハウで使うタグ"
+"tools",388,"ツールの紹介，使い方，導入手順，運用ノウハウで使うタグ"
 "security",363,"セキュリティ全般の話題で使うタグ"
 "programming",308,"プログラミング全般の話題で使うタグ"
 "ubuntu",186,"Ubuntu 固有の設定や検証で使うタグ"
@@ -173,6 +173,7 @@ tag,count,means
 "slice",7,"Go 言語の slice に関する話題で使うタグ"
 "string",7,"プログラミングの文字列操作に関する話題で使うタグ"
 "testing",7,"テストに関する話題または Go 言語における testting パッケージに関する話題で使うタグ"
+"uml",7,"UML (Unified Modeling Language) に関する話題で使うタグ"
 "channel",6,"Go 言語の channel に関する話題で使うタグ"
 "leap-second",6,"閏秒（うるう秒）に関する話題で使うタグ"
 "lint",6,"プログラミングツール lint に関する話題で使うタグ"
@@ -187,7 +188,6 @@ tag,count,means
 "terminal",6,"仮想端末に関する話題で使うタグ"
 "thunderbird",6,"電子メールソフト Thunderbird https://www.thunderbird.net/ に関する話題で使うタグ"
 "tracking",6,"追跡，特にインターネットにおけるユーザ追跡に関する話題で使うタグ"
-"uml",6,"UML (Unified Modeling Language) に関する話題で使うタグ"
 "versioning",6,"ソフトウェアのバージョン番号管理に関する話題で使うタグ"
 "yasugi",6,"安来市内の地域に関する話題で使うタグ"
 "zonepane",6,"Mastodon & Bluesky クライアントツール ZonePane https://play.google.com/store/apps/details?id=com.zonepane に関する話題で使うタグ"
