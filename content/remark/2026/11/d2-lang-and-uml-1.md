@@ -19,9 +19,10 @@ pageType = "text"
 
 ## D2 とは
 
-[D2] はスクリプト言語およびコンパイラの一種で "A modern language that turns text to diagrams" とあるように，テキスト記述から UML 図などの図を生成することができる。
-PlantUML みたいなツールと思えば大体合っている。
-[リポジトリ](https://github.com/d2lang/d2 "d2lang/d2: D2 is a modern diagram scripting language that turns text to diagrams. · GitHub")を見ると [Go] で書かれているようだ。
+[D2] は "Declarative Diagramming" の略だそうで，コンパイラ実装を含むドメイン特化言語（Domain-Specific Language; DSL）の一種である。
+説明に "A modern language that turns text to diagrams" とあるように，テキストコードから UML 図などの図を生成することができる。
+もっと簡単に言うと [PlantUML] みたいなツールで大体合っている。
+[リポジトリ](https://github.com/d2lang/d2 "d2lang/d2: D2 is a modern diagram scripting language that turns text to diagrams. · GitHub")を見るに，実装は [Go] のようだ。
 MPL (Mozilla Public License) 2.0 でライセンスされている。
 
 もともとは Terrastruct 社のプロジェクトとして始まったそうなのだが，同社が事業を終了したため，非営利のプロジェクトとして再出発したらしい。
@@ -124,23 +125,35 @@ $ d2 hello.d2 out.svg
 
 | 拡張子 | フォーマット |
 |:--- |:--- |
-| `.svg` | [SVG](https://d2lang.com/tour/exports/#svg) |
+| `.svg` | [SVG](https://d2lang.com/tour/exports/#svg)，アニメーション可 |
 | `.png` | [PNG](https://d2lang.com/tour/exports/#png) |
 | `.pdf` | [PDF](https://d2lang.com/tour/exports/#pdf) |
 | `.pptx` | [Microsoft PowerPoint](https://d2lang.com/tour/exports/#pptx) |
 | `.webm` | [WebM](https://d2lang.com/tour/exports/#webm) |
-| `.gif` | [GIF](https://d2lang.com/tour/exports/#gif) |
+| `.gif` | [GIF](https://d2lang.com/tour/exports/#gif)，アニメーション可|
 | `.mp4` | [MP4](https://d2lang.com/tour/exports/#mp4) |
 | `.txt` | [ASCII](https://d2lang.com/tour/exports/#ascii) |
 
 また標準入出力として `-` が使える。
-標準入力から入力して標準出力に PNG フォーマットで出力する場合は，以下のように記述する。
+たとえば，標準入力から入力して標準出力に PNG フォーマットで出力する場合は，以下のように記述する。
 
 ```text
 $ echo "x -> y" | d2 --stdout-format=png - - > out.png
 ```
 
 （`out.png` にリダイレクトしている）
+
+`--watch` (短縮形 `-w`) オプションを指定すると簡易 Web サーバが立ち上がり，ファイルの変更を監視して自動的に再コンパイルしてくれる。
+
+```text
+$ d2 -w hello.d2
+success: listening on http://127.0.0.1:37221/?token=EX1girGGKeoQRRDkMEzRsKt-MScaC7n-4KsIIf0XAg8
+info: compiling hello.d2...
+success: successfully compiled hello.d2 to hello.svg in 3.291848ms
+...
+```
+
+{{< fig-img src="./watch-mode.png" title="watch for changes to input and live reload." link="./watch-mode.png" >}}
 
 日本語の記述も問題ない。
 
@@ -212,7 +225,7 @@ Object A -> Object B {
 ```text
 vars: {
   d2-config: {
-  animate-duration: 100
+    animate-duration: 100
   }
 }
 direction: right
@@ -333,7 +346,7 @@ Object N <-> Object O {
 
 目ぼしいものは揃ってる感じかな。
 
-オブジェクトの図形も矩形以外に色々あるよ。
+オブジェクトの図形も矩形以外に色々ある。
 
 ```text
 grid-rows: 5
@@ -434,7 +447,8 @@ multiple style {
 
 [ドキュメント](https://d2lang.com/tour/intro/ "D2 Tour | D2 Documentation")を見ると図形の配置とか色とかかなり細かく指定できるみたい。
 
-次回は [D2] でどこまで UML 図を表現できるか調べてみよう。
+次回以降から [D2] でどこまで UML 図を表現できるか調べてみよう。
 
 [Go]: https://go.dev/
 [D2]: https://d2lang.com/ "D2: Declarative Diagramming -- A modern language that turns text to diagrams"
+[PlantUML]: https://plantuml.com/ "Open-source tool that uses simple textual descriptions to draw beautiful UML diagrams."
