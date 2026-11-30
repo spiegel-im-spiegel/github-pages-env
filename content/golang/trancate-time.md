@@ -3,7 +3,7 @@ title = "時刻の「時」以下を切り捨てる処理"
 date =  "2019-10-31T23:06:37+09:00"
 description = "無責任なこと言って，マジすんません。"
 image = "/images/attention/go-logo_blue.png"
-tags = [ "golang", "programming", "time" ]
+tags = [ "golang", "programming", "time", "unix-time" ]
 pageType = "text"
 
 [scripts]

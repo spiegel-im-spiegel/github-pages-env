@@ -2,7 +2,7 @@
 title = "プログラミング言語との付き合い方"
 date = "2015-11-17T21:52:50+09:00"
 description = "こういう話は好きなので便乗してみる。"
-tags = ["programming", "language"]
+tags = ["programming", "language", "tensorflow"]
 
 [scripts]
   mathjax = false

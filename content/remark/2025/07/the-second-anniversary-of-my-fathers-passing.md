@@ -3,7 +3,7 @@ title = "三回忌法要"
 date =  "2025-07-13T21:44:07+09:00"
 description = "親父殿が鬼籍に入って丸2年経った。"
 image = "/remark/2025/07/the-second-anniversary-of-my-fathers-passing/54651570393_fec3349e2f_k.jpg"
-tags = [ "osanpo-camera", "photography", "matsue", "bike", "ceremony" ]
+tags = [ "osanpo-camera", "photography", "matsue", "bike", "ceremony", "requiem" ]
 pageType = "text"
 
 [scripts]

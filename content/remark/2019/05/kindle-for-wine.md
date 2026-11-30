@@ -3,7 +3,7 @@ title = "Ubuntu でも Kindle 本が読みたい"
 date =  "2019-05-28T21:41:58+09:00"
 description = "Linux プラットフォームで動くネイティブな Kindle アプリケーションはないようで Wine 上で Windows 用の Kindle for PC を起動するしかないようだ。"
 image = "/images/attention/kitten.jpg"
-tags = [ "book", "tools", "ubuntu", "kindle", "wine", "install" ]
+tags = [ "book", "tools", "ubuntu", "kindle", "install" ]
 pageType = "text"
 
 [scripts]

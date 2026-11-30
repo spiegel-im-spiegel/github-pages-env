@@ -4,21 +4,7 @@ date =  "2017-12-17T21:56:39+09:00"
 update = "2018-12-27T17:07:42+09:00"
 description = "おおっ。流石にクラス図は PlantUML の方がいいな。"
 image = "/images/attention/remark.jpg"
-tags        = [ "tools", "plantuml", "uml", "atom", "editor", "java" ]
-
-[author]
-  name      = "Spiegel"
-  url       = "https://baldanders.info/profile/"
-  avatar    = "/images/avatar.jpg"
-  license   = "by-sa"
-  github    = "spiegel-im-spiegel"
-  twitter   = "spiegel_2007"
-  tumblr    = ""
-  instagram = "spiegel_2007"
-  flickr    = "spiegel"
-  facebook  = "spiegel.im.spiegel"
-  linkedin  = "spiegelimspiegel"
-  flattr    = ""
+tags        = [ "tools", "plantuml", "uml", "atom", "editor", "java", "sequence" ]
 
 [scripts]
   mathjax = false

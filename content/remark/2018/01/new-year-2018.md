@@ -3,7 +3,7 @@ title = "今更ですが，年が明けました。"
 date =  "2018-01-11T13:17:31+09:00"
 description = "このままだと大赤字を垂れ流しながら人生終了な気がするなぁ，と心を新たにする2018年。"
 image = "https://photo.baldanders.info/flickr/image/25571919808_o.jpg"
-tags        = [ "living" ]
+tags        = [ "requiem" ]
 
 [scripts]
   mathjax = false

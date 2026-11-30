@@ -3,7 +3,7 @@ title = "テキストエディタ Zed を試してみる"
 date =  "2024-07-15T14:20:40+09:00"
 description = "Atom エディタの元ユーザとして Zed には期待している。"
 image = "/images/attention/kitten.jpg"
-tags = [ "tools", "editor", "zed" ]
+tags = [ "tools", "editor" ]
 pageType = "text"
 
 [scripts]

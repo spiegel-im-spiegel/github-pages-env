@@ -3,7 +3,7 @@ title = "新減塩生活"
 date = "2019-01-26T22:19:11+09:00"
 description = "でも，たまには「おおごっつぉ」もいいぢゃない。トータルで減塩できていればOK。"
 image = "/images/attention/kitten.jpg"
-tags = [ "life" ]
+tags = [ "healthcare" ]
 
 [scripts]
   mathjax = true

@@ -3,7 +3,7 @@ title = "そうだ，シーケンス図を描こう！ （一応クラス図も�
 date =  "2017-09-21T16:54:32+09:00"
 update = "2018-03-06T11:00:35+09:00"
 description = "久しぶりに本ブログをいじくって mermaid でシーケンス図を描けるようにしてみる。"
-tags        = [ "tools", "mermaid", "uml", "hugo", "shortcodes", "web", "site" ]
+tags        = [ "tools", "mermaid", "uml", "hugo", "shortcodes", "web", "site", "sequence" ]
 
 [scripts]
   mathjax = false
