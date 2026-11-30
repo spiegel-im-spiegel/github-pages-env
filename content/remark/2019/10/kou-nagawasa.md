@@ -3,7 +3,7 @@ title = "訃報： 長沢工先生逝去"
 date =  "2019-10-29T23:42:29+09:00"
 description = "長沢工先生は私にとって位置天文学の心の師匠です。"
 image = "/images/attention/kitten.jpg"
-tags = ["astronomy"]
+tags = ["astronomy", "requiem"]
 pageType = "text"
 
 [scripts]

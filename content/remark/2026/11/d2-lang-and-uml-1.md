@@ -4,7 +4,7 @@ date =  "2026-11-29T17:25:58+09:00"
 description = "D2 とは / d2 コマンドのインストール / ちょこっと使ってみる / 基本図形を書き出すだけで終わってしまった"
 isCJKLanguage = true
 image = "/images/attention/kitten.jpg"
-tags = [ "tools", "uml" ]
+tags = [ "tools", "uml", "d2-lang", "helloworld" ]
 pageType = "text"
 
 [scripts]
