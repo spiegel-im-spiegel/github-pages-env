@@ -682,6 +682,24 @@
     ]
   },
   {
+    "hash_id": "cb140fd0939538ceb3e5872f091cb284ce66e8e1",
+    "url": "https://www.oreilly.co.jp/books/9784814401949/",
+    "title": "C4モデル",
+    "description": "本書は、ソフトウェアアーキテクチャを可視化する「C4モデル」の、制作者自身によって書かれた包括的な解説書です。C4モデルのシステム、コンテナ、コンポーネント、コードなどの図ごとに、意図、スコープ、内容、有用性などを紹介します。また、「特定の表記法に縛られない」というC4モデルの特性に基づいて、自分の書く図の表記法をどのように高めるかという話題についても解説しています。ソフトウェアに携わるさまざまな技術者は本書によって、ソフトウェアのアーキテクチャを図式化し、より良いコミュニケーションに役立てられるでしょう。",
+    "image_url": "https://www.oreilly.co.jp/books/images/picture_large978-4-8144-0194-9.jpeg",
+    "image_path": "/images/thumbs/cb140fd0939538ceb3e5872f091cb284ce66e8e1.jpg",
+    "image_width": 110,
+    "stars": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "comment": "\u003ca href='https://d2lang.com/'\u003eC4 モデル\u003c/a\u003eの提唱者である Simon Brown さんによる著作の日本語訳。",
+    "release_date": "2026-12-02"
+  },
+  {
     "hash_id": "ccaacf509af452217c761ec12288b54fb4ef65f3",
     "url": "https://limo.media/articles/-/142867",
     "title": "長野県で「異空間みたいなヘアピンカーブ」に遭遇　緑に覆われた道路に「ジュラシックパークみたい」 | 概要 | LIMO | くらしとお金の経済メディア",
