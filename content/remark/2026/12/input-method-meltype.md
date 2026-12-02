@@ -69,6 +69,8 @@ Mozc のユーザ辞書をエクスポートしたファイルを [Meltype] に�
 ## ブックマーク
 
 - [Release Meltype for Android 0.1.0-preview.1（プレビュー） · yksr-melt/Meltype](https://github.com/yksr-melt/Meltype/releases/tag/android-v0.1.0-preview.1)
+- [ニューラルかな漢字変換システム「Zenzai」の開発  |  さくらのナレッジ](https://knowledge.sakura.ad.jp/42901/)
+- [ニューラルかな漢字変換エンジン「Zenzai」をazooKey on macOSに搭載します](https://zenn.dev/azookey/articles/ea15bacf81521e)
 
 [記事]: https://gigazine.net/news/20261201-meltype/ "PCの半角・全角キーを不要とするべく生み出された新感覚IME「Meltype」、英語を自動認識して半角のままにしてくれるし入力中にライブ変換もしてくれる - GIGAZINE"
 [Meltype]: https://meltype.moe/ "Meltype"
