@@ -42,7 +42,7 @@ sudo aptitude install meltype
 GitHub Pages って apt/aptitude のリポジトリとして使えるんだね。
 まぁ，静的ファイルのやり取りだけなら行けるか。
 
-私は input method として [Fcitx 5]({{< ref "/remark/2024/06/upgrade-ubuntu-24_04-lts.md#fcitx5" >}} "Fcitx 5 を導入する") を使ってるので「Fcitx の設定」で [Meltype] を選択する。
+私は input method のフレームワークとして [Fcitx 5 を使ってる]({{< ref "/remark/2024/06/upgrade-ubuntu-24_04-lts.md#fcitx5" >}} "Fcitx 5 を導入する")ので「Fcitx の設定」で [Meltype] を選択する。
 
 {{< fig-img src="./setting-fcitx5.png" title="Fcitx 5 設定画面" link="./setting-fcitx5.png" width="934" >}}
 
@@ -57,7 +57,7 @@ GitHub Pages って apt/aptitude のリポジトリとして使えるんだね�
 {{< fig-img src="./setting-meltype.png" title="Meltype 設定画面" link="./setting-meltype.png" width="1005" >}}
 
 [Mozc] のユーザ辞書をエクスポートしたファイルを [Meltype] に取り込める。
-素晴らしい！ なお [Meltype] ユーザ辞書の「分類」は単純に絞り込みのキーワードとしてのみ使ってるようなので，「名詞」みたいな品詞分類ではなく，自分が検索しやすい分類名にするとよい。
+素晴らしい！ なお [Meltype] ユーザ辞書の「分類」は単純に絞り込みのキーワードとしてのみ使ってるようなので，「名詞」みたいな品詞分類ではなく，自分が検索しやすい名前を付けるとよい。
 
 使い勝手はまぁまぁかな。
 いや，長年の癖で IM の切り替えをほとんど無意識でやってるため，日本語変換モードで英単語を入力することにまだ慣れないのだ。
@@ -71,6 +71,7 @@ GitHub Pages って apt/aptitude のリポジトリとして使えるんだね�
 - [Release Meltype for Android 0.1.0-preview.1（プレビュー） · yksr-melt/Meltype](https://github.com/yksr-melt/Meltype/releases/tag/android-v0.1.0-preview.1)
 - [ニューラルかな漢字変換システム「Zenzai」の開発  |  さくらのナレッジ](https://knowledge.sakura.ad.jp/42901/)
 - [ニューラルかな漢字変換エンジン「Zenzai」をazooKey on macOSに搭載します](https://zenn.dev/azookey/articles/ea15bacf81521e)
+- [fcitx5の公式から見る2026年の設定事情](https://blazechariot.netlify.app/blog/fcitx5-settings-2026/)
 
 [記事]: https://gigazine.net/news/20261201-meltype/ "PCの半角・全角キーを不要とするべく生み出された新感覚IME「Meltype」、英語を自動認識して半角のままにしてくれるし入力中にライブ変換もしてくれる - GIGAZINE"
 [Meltype]: https://meltype.moe/ "Meltype"
