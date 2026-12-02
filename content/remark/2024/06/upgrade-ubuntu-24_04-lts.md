@@ -324,7 +324,7 @@ $ sudo apt install ubuntu-defaults-ja
 
 将来バージョンでは [PPA] のリポジトリを直接利用できるようになるらしい。
 
-## [Fcitx 5] を導入する
+## [Fcitx 5] を導入する {#fcitx5}
 
 今更だが input method を [Fcitx 5] に変更する。
 
