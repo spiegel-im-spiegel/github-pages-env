@@ -3,7 +3,7 @@ title = "Google vs Oracle の訴訟の行方（最終章）"
 date =  "2021-04-11T11:00:27+09:00"
 description = "これが日本の法制下であれば，おそらく Google は Oracle に勝てないだろう。 "
 image = "/images/attention/kitten.jpg"
-tags = ["code", "intellectual-property", "copyright", "java", "google", "android"]
+tags = ["code", "intellectual-property", "copyright", "java", "google", "android", "fair-use"]
 pageType = "text"
 
 [scripts]

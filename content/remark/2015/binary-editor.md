@@ -3,22 +3,9 @@ date = "2015-12-04T23:14:34+09:00"
 update = "2015-12-05T17:12:51+09:00"
 description = "Windows で EBCDIC を扱えるバイナリ・エディタを紹介。"
 draft = false
-tags = ["tools", "editor", "ebcdic", "windows"]
+tags = ["tools", "editor", "character", "windows"]
 title = "Windows 用バイナリ・エディタ"
 
-[author]
-  avatar = "/images/avatar.jpg"
-  facebook = "spiegel.im.spiegel"
-  flattr = ""
-  flickr = "spiegel"
-  github = "spiegel-im-spiegel"
-  instagram = "spiegel_2007"
-  license = "by-sa"
-  linkedin = "spiegelimspiegel"
-  name = "Spiegel"
-  tumblr = ""
-  twitter = "spiegel_2007"
-  url = "https://baldanders.info/profile/"
 +++
 
 長らく組込み開発から離れているせいもあるが，昨今めっきりバイナリデータを触る機会が減った。

@@ -2,7 +2,7 @@
 title = "著作権と著作権法"
 date = "2015-10-17T15:51:23+09:00"
 description = "まずは「著作権」について簡単におさらい。"
-tags = ["code", "law", "intellectual-property", "copyright"]
+tags = ["code", "law", "intellectual-property", "copyright", "fair-use"]
 
 [scripts]
   mathjax = false

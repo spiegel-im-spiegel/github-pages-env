@@ -2,7 +2,7 @@
 title = "「シルバー・ウィーク」スペシャル： C++ 再勉強中。"
 date = "2016-09-22T16:50:46+09:00"
 description = "C++ 再勉強中。 / alt-right ??? / その他の気になる記事"
-tags = ["programming", "c-plusplus", "language", "politics"]
+tags = ["programming", "language", "politics"]
 
 [scripts]
   mathjax = false

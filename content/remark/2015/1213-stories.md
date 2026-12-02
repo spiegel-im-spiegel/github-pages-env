@@ -3,22 +3,9 @@ date = "2015-12-13T00:21:37+09:00"
 update = "2017-05-02T14:25:02+09:00"
 description = "「あかつき」金星の衛星になる / State of the Commons 2015 / 「往復書簡・クールジャパンを超えて」 / 新潮社 Foresight に入会した"
 draft = false
-tags = [ "astronomy", "jaxa", "creative-commons", "free-culture", "sotc", "media" ]
+tags = [ "astronomy", "jaxa", "creative-commons", "free-culture", "sotc", "media", "vehicle" ]
 title = "週末スペシャル： 「あかつき」金星の衛星になる"
 
-[author]
-  avatar = "/images/avatar.jpg"
-  facebook = "spiegel.im.spiegel"
-  flattr = ""
-  flickr = "spiegel"
-  github = "spiegel-im-spiegel"
-  instagram = "spiegel_2007"
-  license = "by-sa"
-  linkedin = "spiegelimspiegel"
-  name = "Spiegel"
-  tumblr = ""
-  twitter = "spiegel_2007"
-  url = "https://baldanders.info/profile/"
 +++
 
 1. [「あかつき」金星の衛星になる]({{< relref "#venus" >}})

@@ -2,7 +2,7 @@
 title = "日本には「創造的なコモンズ」など成立し得ないことがよっく分かったよ"
 date =  "2017-09-27T07:01:17+09:00"
 description = "Fair use も parody も（法律上は）存在しない日本では「引用か翻案か」で線引するしかない。で，実質は（「共有」などではなく）「お目こぼし」というかたちで権利者の胸三寸で全てが決まってしまうのだ。 つまり権利者が「気に入らない」と言えば，そこで試合終了なのだ。"
-tags = [ "anime", "copyright", "creative-commons", "code", "law", "intellectual-property" ]
+tags = [ "anime", "copyright", "creative-commons", "code", "law", "intellectual-property", "fair-use" ]
 
 [scripts]
   mathjax = false

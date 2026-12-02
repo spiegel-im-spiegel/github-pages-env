@@ -3,7 +3,7 @@ title = "『「はやぶさ2」は何を持ち帰ったのか』を読む"
 date =  "2024-02-23T19:30:20+09:00"
 description = "これを題材にオンラインで読書会とかしたら面白いかもねぇ"
 image = "/images/attention/kitten.jpg"
-tags = [ "book", "astronomy", "hayabusa2", "asteroid" ]
+tags = [ "book", "astronomy", "hayabusa2", "asteroid", "vehicle" ]
 pageType = "text"
 
 [scripts]

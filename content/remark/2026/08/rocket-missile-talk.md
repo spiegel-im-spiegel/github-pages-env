@@ -4,7 +4,7 @@ date =  "2026-08-30T12:27:34+09:00"
 description = "明け方の AI とのバカ話"
 isCJKLanguage = true
 image = "/images/attention/kitten.jpg"
-tags = [ "engineering", "astronomy", "history", "science", "physics" ]
+tags = [ "engineering", "astronomy", "history", "science", "physics", "vehicle" ]
 pageType = "text"
 
 [scripts]

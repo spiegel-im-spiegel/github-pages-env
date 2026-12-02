@@ -2,7 +2,7 @@
 title = "Web フォントに関する覚え書き"
 description = "このサイトの Web フォントまわりを整理したので，覚え書きとして残しておく。"
 date = "2015-10-21T21:41:45+09:00"
-tags = ["character", "font", "web", "google", "ipa", "site"]
+tags = ["character", "font", "web", "google", "ipa", "site", "svg"]
 
 [scripts]
   mathjax = false

@@ -3,7 +3,7 @@ title = "「はやぶさ2」タッチダウンに関するブックマーク"
 date =  "2019-07-17T21:41:40+09:00"
 description = "折角の記念だし各所の記事をブックマークしておこう。"
 image = "/images/attention/kitten.jpg"
-tags = ["astronomy", "asteroid", "hayabusa2", "jaxa", "bookmark"]
+tags = ["astronomy", "asteroid", "hayabusa2", "jaxa", "bookmark", "vehicle"]
 pageType = "text"
 
 [scripts]

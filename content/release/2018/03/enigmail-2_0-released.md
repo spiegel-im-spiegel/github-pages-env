@@ -3,21 +3,7 @@ title = "Enigmail 2.0 Released"
 date = "2018-03-27T21:13:01+09:00"
 description = "って Autocrypt も p≡p もまだ調査してないよ！"
 image = "/images/attention/tools.png"
-tags = [ "tools", "security", "cryptography", "openpgp", "autocrypt", "gnupg" ]
-
-[author]
-  name      = "Spiegel"
-  url       = "https://baldanders.info/profile/"
-  avatar    = "/images/avatar.jpg"
-  license   = "by-sa"
-  github    = "spiegel-im-spiegel"
-  twitter   = "spiegel_2007"
-  tumblr    = ""
-  instagram = "spiegel_2007"
-  flickr    = "spiegel"
-  facebook  = "spiegel.im.spiegel"
-  linkedin  = "spiegelimspiegel"
-  flattr    = ""
+tags = [ "tools", "security", "cryptography", "openpgp", "gnupg" ]
 
 [scripts]
   mathjax = false

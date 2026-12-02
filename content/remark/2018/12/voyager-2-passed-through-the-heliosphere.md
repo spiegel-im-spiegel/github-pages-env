@@ -4,19 +4,7 @@ date = "2018-12-12T12:26:17+09:00"
 update = "2018-12-12T15:48:49+09:00"
 description = "ともあれ Voyager 2 が太陽風の影響を抜けた星間空間に到達したことは確かで，私たち人類にとって未知の空間が待っているのである。"
 image = "/images/attention/kitten.jpg"
-tags = [ "astronomy", "nasa" ]
-
-[author]
-  name      = "Spiegel"
-  url       = "https://baldanders.info/profile/"
-  avatar    = "/images/avatar.jpg"
-  license   = "by-sa"
-  github    = "spiegel-im-spiegel"
-  twitter   = "spiegel_2007"
-  instagram = "spiegel_2007"
-  flickr    = "spiegel"
-  facebook  = "spiegel.im.spiegel"
-  flattr    = ""
+tags = [ "astronomy", "nasa", "vehicle" ]
 
 [scripts]
   mathjax = true

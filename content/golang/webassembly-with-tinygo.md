@@ -3,7 +3,7 @@ title = "TinyGo で WebAssembly"
 date =  "2021-03-11T21:01:29+09:00"
 description = "Go および TinyGo を使って WebAssembly へのコンパイルを行い Web ブラウザ上で動作させるところまでやってみる"
 image = "/images/attention/go-logo_blue.png"
-tags = [ "programming", "golang", "tinygo", "webassembly" ]
+tags = [ "programming", "golang", "tinygo", "embedded", "webassembly" ]
 pageType = "text"
 
 [scripts]

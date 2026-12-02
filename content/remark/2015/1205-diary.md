@@ -3,22 +3,9 @@ date = "2015-12-06T00:22:47+09:00"
 update = "2016-10-18T21:25:39+09:00"
 description = "「はやぶさ2」地球 Swing-by / GnuPG 2.1.10 released / Go 1.5.2 Released / 11月の Flattr / 機械創作でクリエイターは失業するか / 新刊小説の滅亡"
 draft = false
-tags = ["astronomy", "jaxa", "hayabusa2", "swing-by", "security", "cryptography", "openpgp", "gnupg", "tools", "golang", "flattr", "artificial-intelligence", "book"]
+tags = ["astronomy", "jaxa", "hayabusa2", "swing-by", "security", "cryptography", "openpgp", "gnupg", "tools", "golang", "flattr", "artificial-intelligence", "book", "vehicle"]
 title = "週末スペシャル： 「はやぶさ2」地球 Swing-by"
 
-[author]
-  avatar = "/images/avatar.jpg"
-  facebook = "spiegel.im.spiegel"
-  flattr = ""
-  flickr = "spiegel"
-  github = "spiegel-im-spiegel"
-  instagram = "spiegel_2007"
-  license = "by-sa"
-  linkedin = "spiegelimspiegel"
-  name = "Spiegel"
-  tumblr = ""
-  twitter = "spiegel_2007"
-  url = "https://baldanders.info/profile/"
 +++
 
 1. [「はやぶさ2」地球 Swing-by]({{< relref "#hayabusa" >}})

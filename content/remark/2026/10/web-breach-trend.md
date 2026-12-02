@@ -4,7 +4,7 @@ date =  "2026-10-08T12:15:13+09:00"
 description = "「相次ぐWEBシステムからの情報漏洩事案について」という記事を紹介がてら覚え書きを残しておこう。"
 isCJKLanguage = true
 image = "/images/attention/kitten.jpg"
-tags = [ "security", "risk", "web", "vulnerability", "privacy" ]
+tags = [ "security", "risk", "web", "vulnerability", "privacy", "jpcert" ]
 pageType = "text"
 
 [scripts]

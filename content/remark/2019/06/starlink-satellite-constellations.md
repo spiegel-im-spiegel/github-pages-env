@@ -3,7 +3,7 @@ title = "Satellite Constellations : 「光害」問題は新たなステージ�
 date =  "2019-06-15T13:43:24+09:00"
 description = "各団体の声明には激しく同意するところではあるが，一方で「これが宇宙時代のさきがけか」と感慨深い。今後の展開に注目しておこう。"
 image = "/images/attention/kitten.jpg"
-tags = [ "astronomy", "light-pollution" ]
+tags = [ "astronomy", "light-pollution", "iau" ]
 pageType = "text"
 
 [scripts]

@@ -3,7 +3,7 @@ description = "ホンマ2年間楽しませていただきました。ご馳走�
 date = "2016-11-28T20:56:23+09:00"
 update = "2016-11-30T21:40:51+09:00"
 title = "「ふくろう」閉店"
-tags = [ "hiroshima", "drinking" ]
+tags = [ "hiroshima" ]
 draft = false
 
 [scripts]

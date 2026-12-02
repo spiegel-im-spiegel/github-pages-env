@@ -3,7 +3,7 @@ title = "Go 言語でもグラフを描きたい！"
 date =  "2020-04-25T20:48:53+09:00"
 description = " Gonum は本来，数値計算パッケージなのだが plot パッケージを使って簡単なグラフを描くこともできるらしい。"
 image = "/images/attention/go-logo_blue.png"
-tags = [ "programming", "golang", "chart", "math" ]
+tags = [ "programming", "golang", "math" ]
 pageType = "text"
 
 [scripts]

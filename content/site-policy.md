@@ -1,7 +1,7 @@
 +++
 date = "2015-09-05T20:32:00+09:00"
 description = "text.Baldanders.info の運用方針について説明します。"
-tags = ["site", "policy", "privacy", "copyright", "link"]
+tags = ["site", "policy", "privacy", "copyright", "hyperlink"]
 title = "text.Baldanders.info について"
 
 [scripts]

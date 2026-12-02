@@ -3,21 +3,7 @@ title = "Hugo v0.38 がリリース"
 date = "2018-04-02T21:03:37+09:00"
 description = "Chroma Syntax Highlight のアップデートに対応したのは嬉しい。"
 image = "/images/attention/tools.png"
-tags  = [ "tools", "hugo" ]
-
-[author]
-  name      = "Spiegel"
-  url       = "https://baldanders.info/profile/"
-  avatar    = "/images/avatar.jpg"
-  license   = "by-sa"
-  github    = "spiegel-im-spiegel"
-  twitter   = "spiegel_2007"
-  tumblr    = ""
-  instagram = "spiegel_2007"
-  flickr    = "spiegel"
-  facebook  = "spiegel.im.spiegel"
-  linkedin  = "spiegelimspiegel"
-  flattr    = ""
+tags  = [ "tools", "hugo", "syntax-highlight" ]
 
 [scripts]
   mathjax = false

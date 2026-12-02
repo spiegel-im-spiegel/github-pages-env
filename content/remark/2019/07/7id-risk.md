@@ -3,7 +3,7 @@ title = "7iD リスク"
 date =  "2019-07-07T16:26:46+09:00"
 description = "現金決済であれキャッシュレス決済であれ，基盤となるシステムを信用するからこそ成り立つものであり，信用がなくなれば「そこで試合終了」なんだけど。"
 image = "/images/attention/kitten.jpg"
-tags = [ "security", "risk", "defect", "authentication" ]
+tags = [ "security", "risk", "authentication" ]
 pageType = "text"
 
 [scripts]

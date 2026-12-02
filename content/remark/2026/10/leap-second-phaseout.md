@@ -4,7 +4,7 @@ date =  "2026-10-19T15:45:35+09:00"
 description = "エンジニア的には，今後，閏秒の度にサーバに張り付いて監視しなくていいというのは朗報だろう。"
 isCJKLanguage = true
 image = "/images/attention/kitten.jpg"
-tags = [ "leap-second", "astronomy", "engineering", "calendar" ]
+tags = [ "leap-second", "astronomy", "engineering", "calendar", "iau" ]
 pageType = "text"
 
 [scripts]

@@ -3,7 +3,7 @@ title = "GitHub Copilot は貢献者から貢献を奪うか？"
 date =  "2022-07-02T16:42:46+09:00"
 description = "この件を拗らせるようならプロアカウント契約を解除することも考えないといけないだろう。"
 image = "/images/attention/kitten.jpg"
-tags = [ "code", "intellectual-property", "github", "artificial-intelligence" ]
+tags = [ "code", "intellectual-property", "github", "artificial-intelligence", "fair-use" ]
 pageType = "text"
 
 [scripts]

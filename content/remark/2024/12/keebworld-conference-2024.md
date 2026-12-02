@@ -3,7 +3,7 @@ title = "「ミリしら」で KeebWorld Conference 2024 へ行ってみた"
 date =  "2024-12-07T23:27:29+09:00"
 description = "ただ聴きに来ただけという感じになってしまった。発表に対して何を質問していいのかすら分からん"
 image = "/images/attention/kitten.jpg"
-tags = [ "engineering", "ruby", "matsue" ]
+tags = [ "engineering", "matsue", "embedded" ]
 pageType = "text"
 
 [scripts]

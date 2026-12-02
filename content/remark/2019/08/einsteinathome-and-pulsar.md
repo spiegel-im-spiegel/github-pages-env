@@ -3,7 +3,7 @@ title = "Einstein@Home とパルサー"
 date =  "2019-08-18T13:05:54+09:00"
 description = "「計算機・ネットワークは有益な目的に使おう」"
 image = "https://apod.nasa.gov/apod/image/1908/CannonSupernova_English_8404.jpg"
-tags = [ "astronomy", "boinc", "pulsar", "gravity-wave" ]
+tags = [ "astronomy", "boinc", "gravity-wave" ]
 pageType = "text"
 
 [scripts]

@@ -3,7 +3,7 @@ title = "Hugo で Markdeep な記述ができるようになった"
 date =  "2022-03-06T10:53:56+09:00"
 description = "レンダー・フックを使って Mermaid にも対応できる。"
 image = "/images/attention/kitten.jpg"
-tags = [ "hugo", "mermaid" ]
+tags = [ "hugo", "mermaid", "svg" ]
 pageType = "text"
 
 [scripts]

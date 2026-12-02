@@ -3,7 +3,7 @@ title = "貧者の兵器"
 date =  "2019-09-23T19:36:15+09:00"
 description = "気ぃつけなはれや（他人事）"
 image = "/images/attention/kitten.jpg"
-tags = [ "security", "risk", "drone" ]
+tags = [ "security", "risk", "politics" ]
 pageType = "text"
 
 [scripts]

@@ -2,7 +2,7 @@
 title = "週末スペシャル： LIGO が重力波の「直接検出」に成功する！"
 date = "2016-02-14T14:00:52+09:00"
 description = "LIGO が重力波の「直接検出」に成功する！ / aozorahack.org ドメインの取得 / オンラインのプログラム実行環境 paiza.IO / パスワードや秘密鍵の管理はどうしてますか？ / 達人出版会から「数学ガールの秘密ノート」の PDF 版が出てるらしい"
-tags = ["astronomy", "gravity-wave", "book", "aozora", "programming", "security", "authentication", "yubikey", "math"]
+tags = ["astronomy", "gravity-wave", "book", "aozora", "programming", "security", "authentication", "math"]
 
 [scripts]
   mathjax = false

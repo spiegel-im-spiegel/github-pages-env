@@ -2,7 +2,7 @@
 title = "Hugo 0.15 が Apache License 2.0 下でリリース"
 date = "2015-11-26T20:26:45+09:00"
 description = "追加された機能が盛りだくさんあり詳しくは上のリンク先を確認していただくとして，実は今回の目玉はライセンスのアップグレードである。"
-tags = ["hugo", "license", "apache2", "contribution"]
+tags = ["hugo", "license"]
 
 [scripts]
   mathjax = false

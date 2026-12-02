@@ -3,7 +3,7 @@ title = "io.Copy を上限付きで実行する"
 date =  "2020-12-06T14:10:36+09:00"
 description = "「データ解凍爆弾」への対処"
 image = "/images/attention/go-logo_blue.png"
-tags = [ "programming", "golang", "compress" ]
+tags = [ "programming", "golang", "compress", "zlib" ]
 pageType = "text"
 
 [scripts]

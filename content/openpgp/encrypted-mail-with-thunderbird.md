@@ -3,7 +3,7 @@ title = "Thunderbird でメール暗号化"
 date = "2018-06-25T21:32:25+09:00"
 description = "今回は Thunderbird で OpenPGP 暗号化メールをやり取りする手順について簡単に紹介する。"
 image = "/images/attention/openpgp.png"
-tags = [ "openpgp", "security", "cryptography", "mua", "thunderbird", "messaging" ]
+tags = [ "openpgp", "security", "cryptography", "mua", "thunderbird", "messaging", "jpcert" ]
 
 [scripts]
   mathjax = false

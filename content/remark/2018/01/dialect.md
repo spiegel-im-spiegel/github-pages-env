@@ -4,7 +4,7 @@ date =  "2018-01-27T12:34:01+09:00"
 update =  "2018-02-03T22:44:38+09:00"
 description = "まじすか！"
 image = "/images/attention/remark.jpg"
-tags        = [ "japanese", "language" ]
+tags        = [ "japanese", "language", "vehicle" ]
 
 [scripts]
   mathjax = false

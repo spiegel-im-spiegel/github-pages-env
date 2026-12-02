@@ -3,7 +3,7 @@ title = "Syntax Highlighting は子供っぽい？"
 date =  "2023-10-17T21:17:59+09:00"
 description = "じゃけ Go の Playground は色気が少ないのか？ "
 image = "/images/attention/kitten.jpg"
-tags = [ "programming", "tools" ]
+tags = [ "programming", "tools", "syntax-highlight" ]
 pageType = "text"
 
 [scripts]

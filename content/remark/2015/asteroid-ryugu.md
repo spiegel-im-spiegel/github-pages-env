@@ -2,21 +2,9 @@
 date = "2015-10-09T16:01:23+09:00"
 description = "帰ってきたら数百年後とかは勘弁して欲しいですが，よい名前だと思います。"
 draft = false
-tags = ["astronomy", "asteroid", "hayabusa2", "jaxa"]
+tags = ["astronomy", "asteroid", "hayabusa2", "jaxa", "vehicle"]
 title = "「はやぶさ2」の目的地の小惑星の名前が「リュウグウ（Ryugu）」に決定"
 
-[author]
-  avatar = "/images/avatar.jpg"
-  facebook = "spiegel.im.spiegel"
-  flattr = ""
-  github = "spiegel-im-spiegel"
-  instagram = "spiegel_2007"
-  license = "by-sa"
-  linkedin = "spiegelimspiegel"
-  medium = "@spiegel"
-  name = "Spiegel"
-  twitter = "spiegel_2007"
-  url = "https://baldanders.info/profile/"
 +++
 
 - [JAXA | 小惑星探査機「はやぶさ2」の目指す小惑星1999 JU3の名称決定について](http://www.jaxa.jp/press/2015/10/20151005_ryugu_j.html)

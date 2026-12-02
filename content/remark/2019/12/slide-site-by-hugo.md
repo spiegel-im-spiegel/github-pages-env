@@ -3,7 +3,7 @@ title = "Hugo でスライド・サイトを立てる実験"
 date =  "2019-12-21T22:38:36+09:00"
 description = "ちょろんとググってみたら reveal-hugo なる Hugo テーマがあって，内部では reveal.js を使ってスライドを制御しているらしい。"
 image = "/images/attention/kitten.jpg"
-tags = [ "hugo", "presentation", "site", "revealjs" ]
+tags = [ "hugo", "presentation", "site", "revealjs", "syntax-highlight" ]
 pageType = "text"
 
 [scripts]

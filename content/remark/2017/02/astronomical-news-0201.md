@@ -4,21 +4,8 @@ date = "2017-02-01T23:05:44+09:00"
 update = "2018-12-12T15:48:49+09:00"
 title = "最近の天文ニュースより"
 draft = false
-tags = [ "astronomy", "politics", "ephemeris", "moon", "jaxa" ]
+tags = [ "astronomy", "politics", "ephemeris", "moon", "jaxa", "iau" ]
 
-[author]
-  twitter = "spiegel_2007"
-  license = "by-sa"
-  facebook = "spiegel.im.spiegel"
-  instagram = "spiegel_2007"
-  tumblr = ""
-  flattr = ""
-  linkedin = "spiegelimspiegel"
-  flickr = "spiegel"
-  avatar = "/images/avatar.jpg"
-  name = "Spiegel"
-  github = "spiegel-im-spiegel"
-  url = "https://baldanders.info/profile/"
 +++
 
 やぁ。

@@ -4,7 +4,7 @@ date =  "2026-05-20T08:22:59+09:00"
 description = "こうした命に関わるような究極のシステムを設計することはそうそうないと思うが，知識として知っておくのもいいだろう。"
 isCJKLanguage = true
 image = "/images/attention/kitten.jpg"
-tags = [ "astronomy", "nasa", "engineering", "risk" ]
+tags = [ "astronomy", "nasa", "engineering", "risk", "vehicle" ]
 pageType = "text"
 
 [scripts]

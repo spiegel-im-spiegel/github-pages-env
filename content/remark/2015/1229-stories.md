@@ -3,7 +3,7 @@ date = "2015-12-29T16:11:05+09:00"
 update = "2018-12-12T15:48:49+09:00"
 description = "2016年の主な暦象 / 年末年始のセキュリティ / 年末年始の引きこもり予定"
 draft = false
-tags = ["astronomy", "ephemeris", "security", "risk", "management", "games"]
+tags = ["astronomy", "ephemeris", "security", "risk", "management", "games", "transit"]
 title = "ゆく年くる年"
 
 [scripts]

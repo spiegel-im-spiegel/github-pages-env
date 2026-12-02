@@ -3,7 +3,7 @@ title = "TinyGo で WASI 【失敗編】"
 date =  "2021-03-21T17:38:59+09:00"
 description = "どうやったら動かせるのか。どなたか教えてください 🙇"
 image = "/images/attention/go-logo_blue.png"
-tags = [ "programming", "golang", "tinygo", "webassembly" ]
+tags = [ "programming", "golang", "tinygo", "embedded", "webassembly" ]
 pageType = "text"
 
 [scripts]

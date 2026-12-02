@@ -3,7 +3,7 @@ title = "『数学ガールの秘密ノート／ビットとバイナリー』�
 date =  "2019-08-13T10:59:25+09:00"
 description = "学生さんでまだ「夏休みの読書感想文」の題材が決まってないなら是非「ビットとバイナリー」にすべき。"
 image = "/images/attention/kitten.jpg"
-tags = [ "book", "math", "binary" ]
+tags = [ "book", "math" ]
 pageType = "text"
 
 [scripts]

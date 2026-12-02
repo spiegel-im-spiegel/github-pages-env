@@ -3,21 +3,9 @@ date = "2015-09-19T23:43:25+09:00"
 update = "2018-05-15T20:42:53+09:00"
 description = "パッケージ化したのならドキュメントを書きましょう。"
 draft = false
-tags = ["golang", "godoc"]
+tags = ["golang", "programming"]
 title = "Go 言語のドキュメント・フレームワーク"
 
-[author]
-  avatar = "/images/avatar.jpg"
-  facebook = "spiegel.im.spiegel"
-  flattr = ""
-  github = "spiegel-im-spiegel"
-  instagram = "spiegel_2007"
-  license = "by-sa"
-  linkedin = "spiegelimspiegel"
-  medium = "@spiegel"
-  name = "Spiegel"
-  twitter = "spiegel_2007"
-  url = "https://baldanders.info/profile/"
 +++
 
 （初出： [はじめての Go 言語 (on Windows) その8 - Qiita](http://qiita.com/spiegel-im-spiegel/items/5f9e96f226f46089388f)）

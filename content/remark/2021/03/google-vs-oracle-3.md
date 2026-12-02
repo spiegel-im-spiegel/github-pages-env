@@ -3,7 +3,7 @@ title = "Google vs Oracle の訴訟の行方 3"
 date =  "2021-03-29T19:20:47+09:00"
 description = "そういや，どうなったっけ？"
 image = "/images/attention/kitten.jpg"
-tags = ["code", "intellectual-property", "copyright", "java", "google", "android"]
+tags = ["code", "intellectual-property", "copyright", "java", "google", "android", "fair-use"]
 pageType = "text"
 
 [scripts]

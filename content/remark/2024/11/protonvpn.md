@@ -3,7 +3,7 @@ title = "ブラックフライデーなので Proton VPN に加入する"
 date =  "2024-11-26T21:39:13+09:00"
 description = "今どきの VPN って WireGuard で繋いでるんだねぇ"
 image = "/images/attention/kitten.jpg"
-tags = [ "security", "privacy", "risk", "management", "tools", "vpn" ]
+tags = [ "security", "privacy", "risk", "management", "tools", "vpn", "wireguard" ]
 pageType = "text"
 
 [scripts]

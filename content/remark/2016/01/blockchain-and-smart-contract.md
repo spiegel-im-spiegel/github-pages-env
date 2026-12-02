@@ -1,7 +1,7 @@
 +++
 date = "2016-01-07T20:50:45+09:00"
 description = "Bitcoin は「誰が」取り引きしているかについて気にしないが，もっと広く smart contract を考えるのなら何らかの形で「誰が」を保証しなければならないし，そのための基盤（infrastructure）が必要となる，と思うのだがどうだろう。"
-tags = ["blockchain", "smart-contract", "fintech", "engineering"]
+tags = ["blockchain", "fintech", "engineering"]
 title = "Blockchain と Smart Contract"
 
 [scripts]

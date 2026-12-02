@@ -3,7 +3,7 @@ title = "「プラットフォームとフェデレーションとの競争」"
 date =  "2022-11-25T18:56:07+09:00"
 description = "もし Flickr の ActivityPub 対応が実現するなら SNS 活動の軸足を Fediverse へ移してもいいかもしれない。"
 image = "/images/attention/kitten.jpg"
-tags = [ "code", "internet", "generativity", "activitypub", "mastodon", "twitter" ]
+tags = [ "code", "internet", "generativity", "activitypub", "mastodon", "twitter", "hyperlink" ]
 pageType = "text"
 
 [scripts]

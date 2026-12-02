@@ -4,7 +4,7 @@ date =  "2026-04-07T16:19:17+09:00"
 description = "人類はまた月の裏側に到達した。"
 isCJKLanguage = true
 image = "/images/attention/kitten.jpg"
-tags = [ "astronomy", "engineering", "media", "moon", "web", "entertainment", "nasa" ]
+tags = [ "astronomy", "engineering", "media", "moon", "web", "entertainment", "nasa", "vehicle" ]
 pageType = "text"
 
 [scripts]

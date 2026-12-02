@@ -3,7 +3,7 @@ title = "Advanced Package Tool に関する覚え書き"
 date =  "2019-05-10T18:32:34+09:00"
 description = "今回の件で自機でのアプリケーションあるいはパッケージ管理について，ちょっと考えてしまった。"
 image = "/images/attention/kitten.jpg"
-tags = [ "linux", "ubuntu", "install", "tools", "management" ]
+tags = [ "linux", "ubuntu", "install", "tools", "management", "bzip2" ]
 pageType = "text"
 
 [scripts]

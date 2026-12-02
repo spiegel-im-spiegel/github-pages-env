@@ -3,22 +3,9 @@ date = "2017-01-10T20:21:52+09:00"
 update = "2017-10-11T19:18:24+09:00"
 title = "TrueCrypt の代替え製品"
 draft = false
-tags = ["security", "cryptography", "tools", "truecrypt"]
+tags = ["security", "cryptography", "tools"]
 description = "現在メンテナンスが止まっている TrueCrypt の代替え製品を提案する。"
 
-[author]
-  github = "spiegel-im-spiegel"
-  license = "by-sa"
-  flattr = ""
-  facebook = "spiegel.im.spiegel"
-  instagram = "spiegel_2007"
-  tumblr = ""
-  flickr = "spiegel"
-  twitter = "spiegel_2007"
-  url = "https://baldanders.info/profile/"
-  name = "Spiegel"
-  linkedin = "spiegelimspiegel"
-  avatar = "/images/avatar.jpg"
 +++
 
 電子メールで教えていただいた。

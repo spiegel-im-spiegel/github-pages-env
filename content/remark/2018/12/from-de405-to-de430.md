@@ -3,7 +3,7 @@ title = "暦の改訂と天文単位の再定義（再掲載）"
 date = "2018-12-12T15:48:49+09:00"
 description = "この記事は本家サイトで 2015-05-02 に書いた「暦の改訂（DE405 から DE430 へ）」 を再構成したものです。"
 image = "/images/attention/kitten.jpg"
-tags = [ "astronomy", "ephemeris" ]
+tags = [ "astronomy", "ephemeris", "iau" ]
 
 [scripts]
   mathjax = true
