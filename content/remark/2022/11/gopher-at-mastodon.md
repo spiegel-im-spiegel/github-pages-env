@@ -26,7 +26,7 @@ Mastodon...ていうか Fediverse ？ の中の Gopher なアカウントには�
 
 Mastodon 上で `#golang` タグの検索結果を起点に眺めてみると（随時更新）
 
-- [`@golang_discussions@mastodon.social`]((https://mastodon.social/@golang_discussions)) : Golang Weekly のボット
+- [`@golang_discussions@mastodon.social`](https://mastodon.social/@golang_discussions) : Golang Weekly のボット
 - [`@tenntenn@mstdn.jp`](https://mstdn.jp/@tenntenn)
 - [`@_syumai@mstdn.jp`](https://mstdn.jp/@_syumai)
 - [`@nobishii@mstdn.jp`](https://mstdn.jp/@nobishii)

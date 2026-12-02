@@ -75,4 +75,4 @@ YouTube とかも埋め込みにしないで，こんな感じにリンクカー
 ひとりでコードを書くときって AI が QA 役みたいに振る舞ってくれるので，めっちゃ助かっている。
 AI がコードを書くときは私が QA 役かな。
 
-[linkcard]: "https://github.com/spiegel-im-spiegel/linkcard" "spiegel-im-spiegel/linkcard: Information for creating link cards"
+[linkcard]: https://github.com/spiegel-im-spiegel/linkcard "spiegel-im-spiegel/linkcard: Information for creating link cards"

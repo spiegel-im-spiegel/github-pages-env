@@ -22,7 +22,7 @@ pageType = "text"
 あれ？ [大久保ゆう]さん翻訳の「[アリスはふしぎの国で](https://www.aozora.gr.jp/cards/001393/card57320.html)」は5年前に公開されてたよなぁ，
 と思ったら「アーサー・ラッカム挿絵版」らしい。
 
-[アーサー・ラッカム](https://en.wikipedia.org/wiki/Arthur_Rackham "Arthur Rackham - Wikipedia")氏自身は1939年に亡くなられているので，[彼の業績]((http://www.gutenberg.org/ebooks/author/6335 "Books by Rackham, Arthur - Project Gutenberg")は既に公有となっているわけだ。
+[アーサー・ラッカム](https://en.wikipedia.org/wiki/Arthur_Rackham "Arthur Rackham - Wikipedia")氏自身は1939年に亡くなられているので，[彼の業績](http://www.gutenberg.org/ebooks/author/6335 "Books by Rackham, Arthur - Project Gutenberg")は既に公有となっているわけだ。
 
 というわけで，記念として[5年前に本家サイトで書いた記事](https://baldanders.info/blog/000859/ "「アリスはふしぎの国で」")を再構成してお送りする。
 

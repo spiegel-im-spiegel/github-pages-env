@@ -216,7 +216,7 @@ Old: Signature Packet(tag 2)(421 bytes)
 - [わかる！ OpenPGP 暗号 — Baldanders.info](https://baldanders.info/spiegel/cc-license/)
 - [Craig Wright、「証拠は公表したくない」―オーストラリア人起業家、Bitcoinを発明したとの主張から後退 | TechCrunch Japan](https://techcrunch.com/2016/05/05/craig-wright-backs-out-and-wont-prove-that-he-is-bitcoin-creator-satoshi-nakamoto/) : この話はどうやら収束したらしい。やれやれ
 
-[`pgpdump`]: (http://www.mew.org/~kazu/proj/pgpdump/
+[`pgpdump`]: http://www.mew.org/~kazu/proj/pgpdump/ "pgpdump"
 
 ## 参考図書
 
