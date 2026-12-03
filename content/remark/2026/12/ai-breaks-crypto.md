@@ -154,9 +154,8 @@ NSAのFAQでは，ML-KEM-1024とML-DSA-87は全ての機密区分向けとして
 [^3]: {{< pdf-file link="https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0_FAQ_.PDF" title="Commercial National Security Algorithm Suite 2.0 and Quantum Computing Frequently Asked Questions" >}}
 {{< /div-ai >}}
 
-「直ちに進める」といっても今すぐというわけではなく，来年から2030年までを目処に段階的に進める，ということらしい。
-CNSA のような重要システムはスケジュールを前倒しし，その他のシステムについては予定通り2035年を目処に進めていくという感じだろうか。
-まぁ，政府系システムのタイムスケールってのはこんなもんよね。
+{{< pdf-file title="M-26-15" link="https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf" >}} によれば重要システムについては2030年までに PQC へ移行するスケジュールだったようだが NSA の勧告でさらに前倒しになるという感じだろうか。
+この辺は今後の情報に注意する必要がありそうだ。
 
 ### 一方，日本政府は...
 
