@@ -1,5 +1,5 @@
 +++
-title = "RSA が破られたとか誰が言い出したのやら"
+title = "RSA が破られたとか誰が言い出したのやら【追記あり】"
 date =  "2026-12-03T15:38:16+09:00"
 description = "AI を使ったアルゴリズム解析は今後加速するかもしれんねぇ。"
 isCJKLanguage = true
@@ -13,7 +13,7 @@ pageType = "text"
   jsx = false
 +++
 
-詳しい経緯は piyolog さんの以下の記事をどうぞ。
+RSA の噂に関する詳しい経緯は piyolog さんの以下の記事をどうぞ。
 
 - [RSA-2048がAIで破られたとする噂についてまとめてみた - piyolog](https://piyolog.hatenadiary.jp/entry/2026/12/01/141605)
 
@@ -21,6 +21,8 @@ pageType = "text"
 噂，千里を走る。
 掠るどころかニアピンすらしてねーぢゃん。
 かつての RSA 解読チャレンジは[終了](https://www.scientificamerican.com/blog/observations/record-232-digit-number-from-cryptography-challenge-factored/ "Record 232-digit number from cryptography challenge factored | Scientific American")してしまったが，他にも[賞金付きのイベント](https://terraquantum.swiss/news/breaking-rsa-clock-tripwire/ "A Clock and a Tripwire: How the Breaking RSA Challenge Tracks Classical Progress and Watches for Quantum")はあるんだから，そっちで解いてみせろよって話である。
+
+## AI による格子暗号の攻略
 
 {{< ruby "それはさておき" >}}閑話休題{{< /ruby >}}
 
@@ -67,6 +69,8 @@ More evidence—if you can even call it that—that this is related to lattice-b
 
 AI を使ったアルゴリズム解析は今後加速するかもしれんねぇ。
 
+## CRYPTREC による評価レポート
+
 ところで，日本の状況を調べてて知ったのだが，耐量子計算機暗号を含めた「CRYPTREC暗号リスト」改定のパブリックコメントを募集してたみたい。
 
 - [「電子政府における調達のために参照すべき暗号のリスト（CRYPTREC暗号リスト）」の改定（PQC対応）に対する意見募集｜e-Govパブリック・コメント](https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&id=145210792&Mode=0) : 2026-11-11 で〆切
@@ -76,6 +80,99 @@ CRYPTREC は毎年「[CRYPTREC Report](https://www.cryptrec.go.jp/eval_cmte.html
 毎度のことではあるが，道具はどんどん便利になっていくけど，人間というリソースが追いついてない感じがするよ。
 足りないリソースをさらに機械で補おうとして，滅茶苦茶になっていく。
 
+## 【追記】米国政府の動向
+
+国家サイバー長官室（Office of the National Cyber Director），NSA（National Security Agency），CISA（Cybersecurity and Infrastructure Security Agency）による共同声明が出ている。
+
+- [Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities | CISA](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities)
+
+（某おじいちゃん大統領のせいで "Super Intelligence" とか書かされてて草）
+
+内容としては前節までの状況が直ちに影響を及ぼすものではないというもの。
+
+{{< fig-quote type="markdown" title="Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities" link="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities" lang="en" >}}
+Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography. However, with the rapid evolution of SI and the tremendous capabilities being developed, it is incumbent upon industry and the government to work together to expeditiously upgrade our digital infrastructure and cybersecurity capabilities, with the interests of the American people front of mind.
+{{< /fig-quote >}}
+
+さらに6月に耐量子計算機暗号（PQC）への移行準備を加速させる大統領令が発令されていることも併せて述べている。
+
+{{< fig-quote type="markdown" title="Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities" link="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities" lang="en" >}}
+In June, President Trump signed Executive Order 14412 (“Securing the Nation Against Advanced Cryptographic Attacks”) to accelerate the nation’s transition to a post-quantum cryptography readiness posture. As SI capabilities have advanced, the Administration has further accelerated this effort to strengthen cryptographic protections through a coordinated, whole-of-government and whole-of-industry approach.
+{{< /fig-quote >}}
+
+一方 NSA は単独で勧告を発令し，国家安全保障システム（National Security Systems; NSS）の所有者，運用者，ベンダーに対して PQC への移行を直ちに進めるよう促している。
+
+- [NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems > National Security Agency/Central Security Service > Press Release View](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+
+NSA は，CNSA (Commercial National Security Algorithm Suite) 2.0 の導入を優先し，暗号への依存関係を洗い出してリスクを評価し，移行計画を立てるよう勧告している。
+
+ちょっと長いけど，そのまま引用する。
+
+{{< fig-quote type="markdown" title="NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems" link="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" lang="en" >}}
+
+**What should organizations do now?**
+
+NSS owners and operators must prioritize implementation of Commercial National Security Algorithm Suite 2.0 (CNSA 2.0), identify quantum-vulnerable cryptographic dependencies and establish modernization plans.
+
+[NSA just released an advisory, “Immediate Actions to Push Toward Post-Quantum,”](https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF) that outlines necessary steps that organizations can implement immediately.
+
+Additionally, organizations should continue modernization and prioritize the following actions:
+
+- Inventory cryptographic dependencies, including public-key algorithms, digital signatures, and firmware validation mechanisms.
+- Prioritize quantum-resistant firmware signatures and hardware roots of trust, which may be difficult or impossible to update after acquisition.
+- Specify CNSA 2.0 requirements in acquisitions and prioritize appropriately validated products.
+- Develop transition plans for fielded equipment, including hardware replacement when necessary.
+- Ensure systems support cryptographic agility, including sufficient processing power, memory, and capacity for future algorithm updates.
+- Track and report quantum-vulnerable systems in accordance with applicable requirements.
+
+**Next Steps**
+
+Verify vendor PQC readiness and implement mitigations now.
+
+Step 1: Inventory your cryptographic dependencies.<br>
+Step 2: Assess risk.<br>
+Step 3: Triage and implement.<br>
+{{< /fig-quote >}}
+
+CNSA 2.0 の暗号スイートについては [Kagi Assistant] に調べてもらったのだが以下のような感じらしい。
+
+{{< div-ai type="markdown" >}}
+主なアルゴリズムと役割は，次のとおりです。
+
+| 用途 | アルゴリズム | 何をするものか |
+|---|---|---|
+| データの暗号化 | AES-256 | データ本体を暗号化します |
+| 鍵の確立 | ML-KEM-1024 | 通信などで共有する鍵を安全に確立します |
+| デジタル署名 | ML-DSA-87 | ソフトウェアなどの作成者や改変の有無を確認します |
+| ハッシュ | SHA-384またはSHA-512 | データの要約値を作り，完全性確認などに使います |
+| ファームウェア・ソフトウェアの署名 | LMSまたはXMSS | 機器のファームウェアやソフトウェアの署名に使います |
+
+NSAのFAQでは，ML-KEM-1024とML-DSA-87は全ての機密区分向けとして示され，ファームウェア・ソフトウェア署名にはLMSやXMSSも認められています。一方，**SLH-DSAはCNSA 2.0には含まれず，NSSでの使用も承認されていない**とされています。[^3]
+
+なお，ML-KEMはデータを直接暗号化する方式ではなく，暗号化に使う鍵を確立するための方式です。実際のデータ暗号化にはAES-256が使われます。[^3]
+
+[^3]: {{< pdf-file link="https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0_FAQ_.PDF" title="Commercial National Security Algorithm Suite 2.0 and Quantum Computing Frequently Asked Questions" >}}
+{{< /div-ai >}}
+
+「直ちに進める」といっても今すぐというわけではなく，来年から2030年までを目処に段階的に進める，ということらしい。
+CNSA のような重要システムはスケジュールを前倒しし，その他のシステムについては予定通り2035年を目処に進めていくという感じだろうか。
+まぁ，政府系システムのタイムスケールってのはこんなもんよね。
+
+### 一方，日本政府は...
+
+それに対して日本政府の動きはのんびりしたもののようだ。
+
+- [RSA暗号解読のうわさ、平元デジタル相が政府に備えを要請](https://japan.cnet.com/article/35255575/)
+
+{{< fig-quote type="markdown" title="RSA暗号解読のうわさ、平元デジタル相が政府に備えを要請 - CNET Japan" link="https://japan.cnet.com/article/35255575/" >}}
+自民党の国家サイバーセキュリティ戦略本部長を務める平氏は、科学誌Natureが記事を紹介したXの投稿を引用した。平氏は自身の[投稿](https://x.com/TAIRAMASAAKI/status/2126843860227858717)で、米国などの同盟国・同志国や、最先端のAIを開発する企業、国際社会と危機感を共有し、連携を強めるよう政府に求めた。
+
+内閣官房の国家サイバー統括室が2025年11月に公表した[中間とりまとめ](https://www.cas.go.jp/jp/seisaku/pqc/pdf/report_202511.pdf)では、政府機関などの情報システムを原則として2035年までに耐量子計算機暗号（PQC）へ移行することを目指す。
+{{< /fig-quote >}}
+
+軽くググってみたが，これよりも新しい情報は見当たらなかった。
+2035年じゃ遅いかもしれんよ。
+
 ## ブックマーク
 
 - [FIPS 205, Stateless Hash-Based Digital Signature Standard | CSRC](https://csrc.nist.gov/pubs/fips/205/final)
@@ -83,6 +180,9 @@ CRYPTREC は毎年「[CRYPTREC Report](https://www.cryptrec.go.jp/eval_cmte.html
 - [NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems > National Security Agency/Central Security Service > Press Release View](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
   - [NSAが安全性の高い新しい暗号方式「耐量子暗号」への即時移行を呼びかけ](https://gigazine.net/news/20261203-post-quantum-cryptography/)
 - [Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities | CISA](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities)
+- [NSAが安全性の高い新しい暗号方式「耐量子暗号」への即時移行を呼びかけ](https://gigazine.net/news/20261203-post-quantum-cryptography/)
+
+[Kagi Assistant]: https://assistant.kagi.com/ "Kagi Assistant"
 
 ## 参考図書
 
