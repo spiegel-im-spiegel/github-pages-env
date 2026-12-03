@@ -19,7 +19,7 @@ RSA の噂に関する詳しい経緯は piyolog さんの以下の記事をど�
 
 ホンマ，誰が言い出したのやら。
 噂，千里を走る。
-掠るどころかニアピンすらしてねーぢゃん。
+掠るどころかニアミスすらしてねーぢゃん。
 かつての RSA 解読チャレンジは[終了](https://www.scientificamerican.com/blog/observations/record-232-digit-number-from-cryptography-challenge-factored/ "Record 232-digit number from cryptography challenge factored | Scientific American")してしまったが，他にも[賞金付きのイベント](https://terraquantum.swiss/news/breaking-rsa-clock-tripwire/ "A Clock and a Tripwire: How the Breaking RSA Challenge Tracks Classical Progress and Watches for Quantum")はあるんだから，そっちで解いてみせろよって話である。
 
 ## AI による格子暗号の攻略
