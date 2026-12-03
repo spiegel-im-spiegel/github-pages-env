@@ -80,6 +80,9 @@ CRYPTREC は毎年「[CRYPTREC Report](https://www.cryptrec.go.jp/eval_cmte.html
 
 - [FIPS 205, Stateless Hash-Based Digital Signature Standard | CSRC](https://csrc.nist.gov/pubs/fips/205/final)
 - [SP 800-230, Additional SLH-DSA Parameter Sets for Limited Signature Use Cases | CSRC](https://csrc.nist.gov/pubs/sp/800/230/ipd) (Draft)
+- [NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems > National Security Agency/Central Security Service > Press Release View](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+  - [NSAが安全性の高い新しい暗号方式「耐量子暗号」への即時移行を呼びかけ](https://gigazine.net/news/20261203-post-quantum-cryptography/)
+- [Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities | CISA](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities)
 
 ## 参考図書
 
