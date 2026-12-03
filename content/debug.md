@@ -86,7 +86,8 @@ YouTube のキャプションは当面，引用形式の表記とする。
 
 {{< comparable-security-strengths >}}
 
-{{% review-paapi "4621300253" %}} <!-- プログラミング言語Go -->
+{{< review-paapi "4621300253" >}} <!-- プログラミング言語Go -->
+{{< linkcard "9e8d8f717b1d1d85b0da7f07cb10a83b78d4227f" >}} <!-- プログラミング言語Go リンクカード -->
 
 ### 図表＋引用
 
