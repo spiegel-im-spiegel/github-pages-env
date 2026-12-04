@@ -172,6 +172,40 @@ NSAのFAQでは，ML-KEM-1024とML-DSA-87は全ての機密区分向けとして
 軽くググってみたが，これよりも新しい情報は見当たらなかった。
 2035年じゃ遅いかもしれんよ。
 
+### 楕円曲線暗号は破られたか
+
+Bruce Schneier さんが上述の NSA 勧告について言及されている。
+
+- [NSA Urging Rapid Transition to Post-Quantum Cryptography - Schneier on Security](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html)
+
+もともと CNSA は P-384 や P-521 以外の ECDH/ECDSA パラメータを推奨してないそうで（EdDSA も同様），Bruce Schneier さんはこれを「楕円曲線システムへの破壊」と見なしているようだ。
+
+{{< fig-quote type="markdown" title="NSA Urging Rapid Transition to Post-Quantum Cryptography" link="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html" lang="en" >}}
+This implies a break to elliptic curve systems. Almost certainly not a break that exposes operational systems, but one that significantly weakens the current parameters. (Remember that cryptographers have very different definitions of “broken” than regular people do. We think an algorithm is broken is if it weaker than expected, not if it can expose operational systems.)
+{{< /fig-quote >}}
+
+（最後の括弧書きの部分に注意。暗号学者は，アルゴリズムが期待よりも弱ければ「破られた」と表現するが，これは実際に運用されているシステムが直ちに危殆化したことを指すものではない[^c1]）
+
+[^c1]: CRYPTREC の報告書などを見ても，既存アルゴリズムへの攻略論文は毎年のように出されているが，現行システムにダメージを与えるほどの危殆化はほとんどない。
+
+NSA が CNSA 2.0 への移行を急かす理由は，おそらくこれだろう[^c2]。
+
+[^c2]: Bruce Schneier さんは "The NSA does not make these sorts of statements lightly" と書かれているが，かつての NSA の所業を考えるとどうしても疑ってしまうんだよなぁ。だって NSA だよ。
+
+暗号アルゴリズムの攻略に関しては AI 絡みで様々な噂が飛び交っているようだが，安易に乗っかるのは考えものである。
+それでも（NSA ほど性急ではないにせよ）今後暗号スイートの標準が変わること（パラメータ強度の引き上げや（DSA のように）標準からの削除など）は予想できる。
+焦らず状況を注視していくのが賢明だろう。
+暗号オタクたちは今ごろ大騒ぎしてるだろうが（笑）
+
+Bruce Schneier さんも
+
+{{< fig-quote type="markdown" title="NSA Urging Rapid Transition to Post-Quantum Cryptography" link="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html" lang="en" >}}
+The post-quantum algorithms we have are all relatively new, and therefore far less cryptographically studied. That implies that they are more vulnerable to AI cryptanalysis, and not safer alternatives.
+{{< /fig-quote >}}
+
+と書かれているが，ここは激しく同意で，いま慌てて格子暗号に移行する理由はないと思っている。
+まぁ，でも，備えだけはしておかないとね。
+
 ## ブックマーク
 
 - [FIPS 205, Stateless Hash-Based Digital Signature Standard | CSRC](https://csrc.nist.gov/pubs/fips/205/final)
