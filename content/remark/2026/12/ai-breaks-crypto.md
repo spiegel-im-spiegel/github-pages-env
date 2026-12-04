@@ -45,7 +45,7 @@ Also, that the attack requires a quantum computer. We don’t have one of those 
 なので，論文の内容に関わらず，今すぐどうこうという話ではない。
 とはいえ，昨今の量子コンピュータの進歩は著しいので，今後の動向を注視していくべきだろう。
 
-前述の RSA の噂とも絡むと思うが，そもそも公開鍵暗号は対称暗号に比べて弱いため，ターゲットになりやすい。
+前述の RSA の噂とも絡むと思うが，格子暗号を含め，そもそも公開鍵暗号は対称暗号に比べて弱いため，ターゲットになりやすい。
 
 {{< fig-quote type="markdown" title="Will AI Break Cryptography This Week?" link="https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html" lang="en" >}}
 Two, public-key algorithms are more vulnerable than symmetric algorithms: block and stream ciphers, hash functions. Former Bletchly Park cryptanalyst Ian Cassells once said that “cryptography is a mixture of mathematics and muddle, and without the muddle the mathematics can be used against you.” Public-key cryptography has a much higher math-to-muddle ratio—making those algorithms easier targets for superhuman mathematical research techniques.
