@@ -80,7 +80,7 @@ CRYPTREC は毎年「[CRYPTREC Report](https://www.cryptrec.go.jp/eval_cmte.html
 毎度のことではあるが，道具はどんどん便利になっていくけど，人間というリソースが追いついてない感じがするよ。
 足りないリソースをさらに機械で補おうとして，滅茶苦茶になっていく。
 
-## 【追記】米国政府の動向
+## 【追記1】米国政府の動向
 
 国家サイバー長官室（Office of the National Cyber Director），NSA（National Security Agency），CISA（Cybersecurity and Infrastructure Security Agency）による共同声明が出ている。
 
@@ -205,6 +205,47 @@ The post-quantum algorithms we have are all relatively new, and therefore far le
 
 と書かれているが，ここは激しく同意で，いま慌てて格子暗号に移行する理由はないと思っている。
 まぁ，でも，備えだけはしておかないとね。
+
+## 【追記2】EFF の見解
+
+[p2ptk.org](https://p2ptk.org/) さんから EFF 記事の翻訳が出ていた。
+いつもながら有難いことです {{% emoji "ペコン" %}}
+
+- [What This Week's Cryptography News Means for You](https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you) (原文)
+- [今週の暗号騒動は、あなたにとって何を意味するのか – p2ptk[.]org](https://p2ptk.org/security/5726)
+
+EFF は今回の騒動（news）をふたつに分けて論じている。
+ひとつは大量計算機暗号の攻略論文について，もうひとつは NSA の勧告についてである。
+いずれもこの記事の関心領域と重なるので，この節で紹介しておく。
+
+まず，最初の耐量子計算機暗号（PQC）の攻略論文については「暗号学者にとっては研究の有益な方向性を示すものだが、一般の人々にとっては「取るに足らない話」」と断じているのでスルーでいいだろう（笑）
+
+もうひとつについては「詳細が公開されていないため、明確に語るのが難しい」としながらも以下のように述べている。
+
+{{< fig-quote type="markdown" title="今週の暗号騒動は、あなたにとって何を意味するのか" link="https://p2ptk.org/security/5726" >}}
+各国の国家安全保障機関は、量子コンピュータが実用化された暁に解読することを見越して、インターネット上のデータを大量に収集でき、実際にそうしている。これは「今すぐ収集、後で復号（harvest now, decrypt later）」と呼ばれる手法だ。今週明らかになった脆弱性によって変わりそうなのは、そうして収集されたデータの一部が、十分に大規模な量子コンピュータの登場を待たずして、近いうちに解読可能になりそうだという点である。
+{{< /fig-quote >}}
+
+Signal や iMessage は既に PQC に対応しているらしい。
+OpenSSH も2025年のバージョン10から楕円曲線暗号（ECC）とのハイブリッド鍵（`mlkem768x25519-sha256`）が[鍵生成時のデフォルト](https://www.openssh.org/pq.html "OpenSSH: Post-Quantum Cryptography")になった。
+
+Web ブラウザは少し複雑なようだ。
+
+{{< fig-quote type="markdown" title="今週の暗号騒動は、あなたにとって何を意味するのか" link="https://p2ptk.org/security/5726" >}}
+ハンドシェイク――ブラウザがウェブサーバとのセキュアな通信を確立する際の最初のステップ――は、多くのウェブサーバがすでに耐量子暗号に対応済みで、その恩恵を受けるには最新のブラウザさえあればよい。HTTPSのなかで最も優先的にアップグレードすべきなのはハンドシェイクなので、これは朗報だ。しかし、HTTPS向けの耐量子暗号の証明書はまだ広く普及しておらず、[開発が着々と進められている](https://blog.cloudflare.com/bootstrap-mtc)段階にとどまる。
+{{< /fig-quote >}}
+
+証明書に関しては，当面は鍵強度を上げることで対応することになるかもしれない。
+たとえば，このブログサイトの証明書は Let's Encrypt から発行されているが RSA 2048 ビット鍵を使用しているようだ。
+GitHub Pages による自動更新なので私が関与することではないが，ECC に不安があるというなら当面このままか（RSA にも不安があるなら）鍵強度を 3072～4096 ビット程度に上げるかもしれないねぇ。
+
+{{< fig-quote type="markdown" title="今週の暗号騒動は、あなたにとって何を意味するのか" link="https://p2ptk.org/security/5726" >}}
+業界には大規模かつ緊急の取り組みが求められるものの、ユーザへのメッセージはシンプルである――ソフトウェアを常に最新の状態に保ち、アップグレードされたアルゴリズムをいち早く受け取れるようにしておくこと。また、パスワードを使い回さず、二要素認証を導入するといった[デジタル衛生の基本](https://ssd.eff.org/playlist/want-security-starter-pack)も実践してほしい。そうしておけば、仮にどこかのウェブサイトやサービスのセキュリティが低下したとしても、ほかの場所では安全でいられる。
+{{< /fig-quote >}}
+
+そうか。
+Web で PQC への移行が全面的に行われれば，古いブラウザや携帯端末では見れなくなるサイトが増えるのか。
+ハッシュ関数の危殆化で MD5 → SHA-1 → SHA-2 と移行するたびに適応できないアプリやプラットフォームが取り残されてきたが，今後似たようなことが起きるかもしれない。
 
 ## ブックマーク
 
