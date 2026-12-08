@@ -51,6 +51,20 @@ This is a paragraph under H2.
 
 This is a paragraph under H3.
 |
+
+jtext: |md
+# 見出し1
+
+これは見出し1の paragraph です。
+
+## 見出し2
+
+これは見出し2の paragraphです。
+
+### 見出し3
+
+これは見出し3の paragraph です。
+|
 ```
 
 [Source Sans Pro][Source Sans] が使われているのがわかると思う。
