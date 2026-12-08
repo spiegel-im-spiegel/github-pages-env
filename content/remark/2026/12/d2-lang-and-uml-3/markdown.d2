@@ -1,0 +1,49 @@
+grid-rows: 2
+grid-columns: 2
+
+text: |md
+# This is an H1
+
+This is a paragraph under H1.
+
+## This is an H2
+
+This is a paragraph under H2.
+
+## This is an H3
+
+This is a paragraph under H3.
+|
+
+jtext: |md
+# 見出し1
+
+これは見出し1の paragraph です。
+
+## 見出し2
+
+これは見出し2の paragraphです。
+
+## 見出し3
+
+これは見出し3の paragraph です。
+|
+
+hello: |go
+package main
+
+import "fmt"
+
+func main() {
+    fmt.Println("Hello, world!")
+}
+|
+
+formula: |latex
+  \lim_{h \rightarrow 0 } \frac{f(x+h)-f(x)}{h} = 日本語
+|
+
+text.shape: rectangle
+jtext.shape: rectangle
+hello.shape: rectangle
+formula.shape: rectangle
