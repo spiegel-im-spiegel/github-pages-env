@@ -25,7 +25,6 @@ pageType = "text"
 [d2 コマンドのインストール]: {{< ref "/remark/2026/11/d2-lang-and-uml-1.md">}} "D2 言語と UML (1)： d2 コマンドのインストール"
 [先に C4 モデルについて書いておくか]: {{< ref "/remark/2026/11/d2-lang-and-uml-2.md">}} "D2 言語と UML (2)： 先に C4 モデルについて書いておくか"
 [書体とフォント]: {{< ref "/remark/2026/12/d2-lang-and-uml-3.md">}} "D2 言語と UML (3)： 書体とフォント"
-<!-- [クラス図]: {{< ref "/remark/2026/12/d2-lang-and-uml-4.md">}} "D2 言語と UML (4)： クラス図" -->
 
 ## 組込みフォント
 
