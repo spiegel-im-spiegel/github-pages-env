@@ -47,7 +47,7 @@ This is a paragraph under H1.
 
 This is a paragraph under H2.
 
-## This is an H3
+### This is an H3
 
 This is a paragraph under H3.
 |
