@@ -255,6 +255,7 @@ Web で PQC への移行が全面的に行われれば，古いブラウザや�
   - [NSAが安全性の高い新しい暗号方式「耐量子暗号」への即時移行を呼びかけ](https://gigazine.net/news/20261203-post-quantum-cryptography/)
 - [Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities | CISA](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities)
 - [NSAが安全性の高い新しい暗号方式「耐量子暗号」への即時移行を呼びかけ](https://gigazine.net/news/20261203-post-quantum-cryptography/)
+- [「危機に対応する」のではなく「危機が訪れる前に備える」 -- AI に関する四方山話]({{< ref "/remark/2026/12/ai-musings.md#crypto" >}})
 
 [Kagi Assistant]: https://assistant.kagi.com/ "Kagi Assistant"
 
