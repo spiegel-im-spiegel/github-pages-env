@@ -138,3 +138,7 @@ AI が当たり前の世界では「人類は万物の霊長」などと誇れ�
 だって，今ですら人間の数学者が機械の連絡係をしてるんだよ。
 
 来年はどういう年になるんだろうねぇ...
+
+## ブックマーク
+
+- [Ubuntu Certified Security Scanner Program，ポスト量子暗号（PQC）への移行，Ubuntu 27.04（tenacious）の開発：26.04 to 26.10のアップグレードの開始・ドキュメントの統合 | gihyo.jp](https://gihyo.jp/admin/clip/01/ubuntu-topics/202612/11)
