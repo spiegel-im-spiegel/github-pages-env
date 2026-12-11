@@ -43,8 +43,19 @@ pageType = "text"
 
 私はスマホに [Onkyo HF Player] を[入れていて]({{< ref "/remark/2024/03/high-resolution-audio.md" >}} "スマホで高解像度音楽ファイルを鳴らしてみる")，楽曲の音源を入れてヘヴィローテーションしているのだが，これも [Last.fm] の[アプリ][Last.fm アプリ]で認識できた。
 
+{{< div-box type="markdown" >}}
+**【2026-12-11 追記】**
+
+[なうぷれあっと]は scrobble データの取得元を Last.fm から [teal.fm] 等に変更した。
+
+- [teal.fm と「なうぷれあっと」をつないでみた]({{< ref "/remark/2026/12/nowplayingat-tealfm.md" >}})
+
+[なうぷれあっと]: https://nowplayingat.suibari.com/ "なうぷれあっと"
+[teal.fm]: https://teal.fm/ "teal.fm - Your music journey, beautifully tracked"
+{{< /div-box >}}
+
 [なうぷれあっと] のデータは各ユーザの PDS リポジトリに公開情報として格納される。
-[なうぷれあっと]自体はユーザの視聴データを保持しないが，各 PDS リポジトリのデータをかき集めてトップページに統計情報を表示しているらしい。
+[なうぷれあっと]サーバ自体はユーザの scrobble データを保持しないが，各ユーザの PDS リポジトリにデータを置き，さらにそれらをかき集めてトップページに統計情報を表示しているらしい。
 
 {{< fig-quote type="markdown" title="日本の音楽シーンをATプロトコルで共有するSNSを作った" link="https://note.com/suibari/n/n30d0da7aaa13" >}}
 ATプロトコルは **分散型アーキテクチャ** です。「再生回数が多い曲」「人気ユーザー」のような集計は、複数のサーバーをまたぐデータを扱う必要があります。
