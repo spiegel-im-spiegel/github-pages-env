@@ -81,7 +81,7 @@ pageType = "text"
     </tr><tr>
       <td class="nowrap"><a href="https://teal.fm/">teal.fm</a></td>
       <td class="nowrap"><a href="https://teal.fm/profile/baldanders.info">@baldanders.info</a></td>
-      <td>Scrobble データ収集, <a href="https://bsky.app/profile/did:plc:w7fwp2mtlaaffnx42wsc76wt">メイン</a>アカウント使用</td>
+      <td>音楽再生データ収集, <a href="https://bsky.app/profile/did:plc:w7fwp2mtlaaffnx42wsc76wt">メイン</a>アカウント使用</td>
     </tr><tr>
       <td></td><td></td><td></td>
     </tr><tr>
