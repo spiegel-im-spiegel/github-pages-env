@@ -47,7 +47,9 @@ https://nowplayingat.suibari.com/
 
 ブラウザで音楽を聴くことは殆どないので Web Scrobbler は却下。
 セルフホスト型は自宅サーバをあまり外に晒したくない（権限管理が面倒くさい）ので遠慮したいところ。
-要は [teal.fm] へ直接的または間接的に再生データを送信できればいいんだよな。
+要は [teal.fm] へ直接的または間接的に再生データを送信できればいいんだよな[^t1]。
+
+[^t1]: 厳密には「[なうぷれあっと]」は再生データの読み書きに [teal.fm] と同一の Lexicon (`fm.teal.feed.play`) を用いており，再生データを送る側も同じ Lexicon を用いていれば「[なうぷれあっと]」と [teal.fm] と双方に互換性を保てるようになっている。
 
 {{< fig-img src="./setting-nowplayingat.png" title="設定 | なうぷれあっと" link="https://nowplayingat.suibari.com/" >}}
 
@@ -98,6 +100,16 @@ Pleroma や Last.fm/ListenBrainz 互換サービスにも送れるみたいだ�
 
 これでしばらく様子を見ることにしよう。
 
+今回の作業の内容を簡単に図にしてみた。
+参考にどうぞ。
+
+{{< fig-img src="./scrobbling.svg" title="Scrobbling サービスとアプリの構成" link="./scrobbling.svg" lang="en" >}}
+
+ソースコードは[こちら](./scrobbling.d2)。
+
+## ブックマーク
+
+- [なうぷれあっと とは | 聴いた音楽を Bluesky の会話に](https://nowplayingat.suibari.com/about)
 
 [Kagi Assistant]: https://assistant.kagi.com/ "Kagi Assistant"
 [なうぷれあっと]: https://nowplayingat.suibari.com/ "なうぷれあっと"

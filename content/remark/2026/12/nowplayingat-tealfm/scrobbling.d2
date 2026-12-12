@@ -1,0 +1,154 @@
+vars: {
+  d2-config: {
+    layout-engine: tala
+    theme: 200
+    # Animation settings
+    animate-interval: 1200ms
+    animate-duration: 900ms
+    animate-progress: false
+  }
+  styles: {
+    data: {
+      animated: true
+    }
+  }
+
+}
+direction: right
+
+User: |md
+  ## Bluesky ユーザ
+
+  Android 端末内の<br/>
+  音楽再生アプリで<br/>
+  再生した楽曲を<br/>
+  定期的に Bluesky に<br/>
+  自動送信したい。
+| {
+  shape: c4-person
+  style: {
+    multiple: true
+  }
+}
+
+Android : Android 端末 {
+  shape: rectangle
+  style: {
+    border-radius: 0
+  }
+
+  MusicApp: |md
+    ## 音楽再生アプリ
+
+    MediaSession に<br/>
+    対応するアプリなら<br/>
+    何でもOK
+  | {
+    shape: rectangle
+    style: {
+      border-radius: 0
+    }
+  }
+
+  Scrobbler: |md
+    ## Pano Scrobbler
+    Scrobbling アプリ
+
+    MediaSession を通じ<br/>
+    再生状況および楽曲情報を<br/>
+    Scrobble データとして収集し<br/>
+    指定するサービスに送信する
+
+    対応するサービス:
+
+    - last.fm
+    - ListenBrainz
+    - libre.fm
+    - teal.fm
+    - Pleroma
+  | {
+    shape: rectangle
+      style: {
+        border-radius: 0
+      }
+  }
+}
+
+scrobblesvc: |md
+  Atmosphere 外の Scrobbling サービス
+
+  last.fm, ListenBrainz など
+| {
+  shape: rectangle
+  style: {
+    multiple: true
+  }
+}
+
+atproto : atproto / Atmosphere {
+  shape: rectangle
+  style: {
+    double-border: true
+  }
+
+  Bluesky: |md
+    ## Bluesky
+    ソーシャルメディア・サービス
+
+    PDS 等のバックエンドサービスとの<br/>
+    やり取りは省略する
+  | {
+    shape: rectangle
+  }
+
+  nowplayingat: |md
+    ## なうぷれあっと
+    Scrobbling サービス
+
+    PDS から<br/>
+    ユーザの Scrobble データを<br/>
+    収集し，統計情報等を提供する
+
+    設定に従って聴取情報を<br/>
+    Bluesky へポストする
+
+    teal.fm とデータを共有する
+  | {
+    shape: rectangle
+  }
+
+  tealfm: |md
+    ## teal.fm
+    Scrobbling サービス
+
+    PDS から<br/>
+    ユーザの Scrobble データを<br/>
+    収集し，統計情報等を提供する
+  | {
+    shape: rectangle
+  }
+
+  PDS: |md
+    ## PDS
+    Personal Data Servers
+
+    ユーザの Scrobble データを<br/>
+    `fm.teal.feed.play` 形式で<br/>
+    格納する
+  | {
+    shape: cylinder
+    style: {
+      multiple: true
+    }
+  }
+
+}
+
+User -> Android.MusicApp: 楽曲を再生する
+Android.MusicApp <- Android.Scrobbler: "MediaSession を通じ\n再生状況を取得"
+Android.Scrobbler -> atproto.PDS: scrobble データを送信する { style: { ...${styles.data} }}
+Android.Scrobbler -> scrobblesvc: scrobble データを送信する { style: { ...${styles.data} }}
+atproto.PDS -> atproto.nowplayingat: scrobble データを取得する { style: { ...${styles.data} }}
+atproto.PDS -> atproto.tealfm: scrobble データを取得する { style: { ...${styles.data} }}
+atproto.nowplayingat -> atproto.Bluesky: 聴取情報をポストする
+User -> atproto.Bluesky: タイムラインを読む
