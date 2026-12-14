@@ -28,7 +28,7 @@ draft = true
 
 
 
-[Go]: https://go.dev/
+[Go]: https://go.dev/ "The Go Programming Language"
 
 ## 参考図書
 
