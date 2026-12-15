@@ -11,6 +11,15 @@ pageType = "text"
   mermaidjs = true
 +++
 
+{{< div-box type="markdown" >}}
+## 【2026-12-16 追記】
+
+ECLEAR plus は 2026年でサポートを終了した。
+現在は [ELECOM Healthcare] へ移行している。
+
+[ELECOM Healthcare]: https://healthcare.elecom.co.jp/ "ELECOM Healthcare"
+{{< /div-box >}}
+
 ## 血圧計と体重計の計測値を自動入力したい
 
 きっかけは Amazon の Prime Day で [Anker 製のスマート体重（体組成）計](https://www.amazon.co.jp/dp/B0BG5FJ33T?tag=baldandersinf-22&linkCode=ogi&th=1&psc=1 "Amazon.co.jp: Anker Eufy (ユーフィ) Smart Scale P2 Pro（体重体組成計）【アプリ対応/Fitbit連携/体脂肪率/BMI/心拍数/筋肉量/基礎代謝量/水分量/体脂肪量/骨量/内臓脂肪/タンパク質/骨格筋量/皮下脂肪/体内年齢/ボディタイプ / 3Dモデル】ブラック : ホーム＆キッチン")が安売りされてるのを見かけたこと。
@@ -221,6 +230,7 @@ graph TB
 
 [Garmin Connect]: https://connect.garmin.com/
 [ECLEAR plus]: https://app.elecom.co.jp/eclear_plus/ "ECLEAR plus | 血圧や体重、歩数の管理ができるヘルスケアアプリ"
+[ELECOM Healthcare]: https://healthcare.elecom.co.jp/ "ELECOM Healthcare"
 [MyFitnessPal]: https://www.myfitnesspal.com/ "無料カロリーカウンター、ダイエット & エクササイズ日記 | MyFitnessPal"
 [Health Sync]: https://healthsync.app/ "Health Sync"
 
