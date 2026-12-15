@@ -25,11 +25,11 @@ pageType = "text"
 
 ```bash
 sudo install -d -m 0755 /etc/apt/keyrings # keyrings ディレクトリがない場合
-curl -fsSL https://yksr-melt.github.io/Meltype/apt/meltype-archive-key.asc | sudo tee /etc/apt/keyrings/meltype-archive-key.asc >/dev/null
+curl -fsSL https://pkg.meltype.moe/apt/meltype-archive-key.asc | sudo tee /etc/apt/keyrings/meltype-archive-key.asc >/dev/null
 sudo chmod 0644 /etc/apt/keyrings/meltype-archive-key.asc # 権限設定が必要な場合のみ
 sudo tee /etc/apt/sources.list.d/meltype.sources >/dev/null <<'EOF'
 Types: deb
-URIs: https://yksr-melt.github.io/Meltype/apt
+URIs: https://pkg.meltype.moe/apt
 Suites: stable
 Components: main
 Architectures: amd64 arm64
@@ -39,8 +39,15 @@ sudo aptitude update
 sudo aptitude install meltype
 ```
 
-GitHub Pages って apt/aptitude のリポジトリとして使えるんだね。
-まぁ，静的ファイルのやり取りだけなら行けるか。
+~~GitHub Pages って apt/aptitude のリポジトリとして使えるんだね。
+まぁ，静的ファイルのやり取りだけなら行けるか。~~
+
+{{< div-box type="markdown" >}}
+**【2026-12-16 追記】**
+
+リポジトリの場所が変わった。
+念のため公開鍵も取り直したほうがいいかも。
+{{< /div-box >}}
 
 私は input method のフレームワークとして [Fcitx 5 を使ってる]({{< ref "/remark/2024/06/upgrade-ubuntu-24_04-lts.md#fcitx5" >}} "Fcitx 5 を導入する")ので「Fcitx の設定」で [Meltype] を選択する。
 
