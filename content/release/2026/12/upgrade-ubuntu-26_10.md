@@ -27,6 +27,18 @@ pageType = "text"
 アップグレード自体は全く問題なく終了。
 さすが時間をかけただけある（笑）
 
+```text
+$ lsb_release -a
+No LSB modules are available.
+Distributor ID: Ubuntu
+Description:    Ubuntu 26.10
+Release:        26.10
+Codename:       stonking
+```
+
+「LSB ってなに？」と AI に訊いたのだが，LSB (Linux Standard Base) は Linux ディストリビューション間の互換性を確保するための標準規格で，特に古いアプリケーション・バイナリで必要なことがあるらしい。
+別になくてもいいよ，と AI に言われたのでスルーする。
+
 今回はセキュリティ・ツール周りで大きな変更があるようだ。
 気になる部分だけピックアップしてみる。
 
@@ -46,7 +58,7 @@ $ ssh -V
 OpenSSH_10.5p1 Ubuntu-gssapi-1ubuntu3.1, OpenSSL 4.0.3 29 Sep 2026
 ```
 
-相変わらずマイナー・バージョン番号が微妙に古いのがやれやれな感じだが，適切にバックポート・パッチが入っていると期待しよう。
+[OpenSSH] も [OpenSSL] も，相変わらずマイナー・バージョン番号が微妙に古いのがやれやれな感じだが，適切にバックポート・パッチが入っていると期待しよう。
 ホンマにこの辺どうにかならん？ 生成 AI (エージェント) の高機能化でセキュリティ・リスクが上がってるご時世に公式バージョンと乖離してるのは感心せんねぇ。
 
 鍵生成のコマンドラインは
@@ -91,12 +103,14 @@ Ubuntu 26.10 adopts the Rust-based Sequoia PGP into the main archive, providing 
 The goal is for Sequoia PGP to become Ubuntu’s default OpenPGP toolchain, with `sq` and `sqv` serving as counterparts to the traditional `gpg` and `gpgv` utilities, respectively. By adopting Sequoia, Ubuntu can maintain OpenPGP interoperability while moving its core implementation toward a more maintainable and memory-safe foundation.
 {{< /fig-quote >}}
 
-このように Ubuntu 側は [Sequoia-PGP] を Ubuntu のデフォルトの OpenPGP ツールチェーンにすることを目標にしている。
+引用にあるように Ubuntu 側は [Sequoia-PGP] を Ubuntu のデフォルトの OpenPGP ツールチェーンにすることを目標にしている。
 
-現在 OpenPGP 周辺は [RFC 9580] として新たに標準化されたバージョンと [LibrePGP] に乖離していて，困ったことに OpenPGP のリファレンス実装であった筈の [GnuPG] は [LibrePGP] 側なのである。
+現在 OpenPGP 周辺は [RFC 9580] として新たに標準化されたバージョンと [LibrePGP] に乖離していて[^op1]，困ったことに OpenPGP のリファレンス実装であった筈の [GnuPG] は [LibrePGP] 側なのである。
 端的に言って非常に面倒くさいことになっている。
 なんでこんなお家騒動みたいなことになってるんだか。
 これのせいで私は OpenPGP について真面目に追いかけるのをやめている。
+
+[^op1]: ものすごく簡単に言うと [LibrePGP] は V5 パケットバージョンをベースにした仕様だが [RFC 9580] は V5 パケットを事実上捨てて V6 パケットを定義してしまっている。PQC を含む新しい暗号アルゴリズムは V5 または V6 パケットに格納されるため，ここで仕様に乖離が生じる。
 
 そしたらこれである。
 
@@ -120,7 +134,7 @@ Home: /home/username/.gnupg
 ハッシュ: SHA1, RIPEMD160, SHA256, SHA384, SHA512, SHA224
 ```
 
-ちなみに 2.4 系は今年の6月いっぱいでサポートが終了している。
+ちなみに 2.4 系は以前からの[予告](https://lists.gnupg.org/pipermail/gnupg-announce/2025q4/000500.html "[Announce] GnuPG 2.5.16 released")通り，今年6月いっぱいでサポートを終了している（現在は 2.5 系が安定バージョン）。
 [Ubuntu] はサポートの切れたバージョンを提供し続けているわけだ。
 
 [GnuPG] 2.4 系と現行の 2.5 系の最大の違いは PQC サポートの有無で，この PQC 実装方式こそが OpenPGP 側との最大の差異でもある。
@@ -130,7 +144,7 @@ Home: /home/username/.gnupg
 ちなみに，みんな大好き git の電子署名は [GnuPG] のコマンド体系に依存しているため，簡単に [Sequoia-PGP] に置き換えれない[^c1]。
 
 また，私自身は [Sequoia-PGP] の実装を（今のところは）あまり信用していない。
-[GnuPG] で長年悩まされてきたサイドチャネル攻撃などに（[GnuPG] は暗号技術の専門家の研究対象になっている），どの程度の耐性があるか全く分からない（これは現行 PQC 標準の実装についても同じだが）。
+[GnuPG] で長年悩まされてきたサイドチャネル攻撃などに，どの程度の耐性があるか全く分からない（これは現行 PQC 標準の実装についても同じだが。[GnuPG] 実装は長年，暗号技術専門家の研究対象のひとつになっている）。
 [Ubuntu] の `sq`/`sqv` 実装で，[バックエンド](https://docs.rs/crate/sequoia-openpgp/latest/source/README.md "sequoia-openpgp 2.6.0 - Docs.rs")を既定の Nettle ではなく [OpenSSL] を使っているのも気になるところだ。
 
 さらに言えば，2024年の時点で資金不足により[外部のセキュリティ監査を受けていない](https://sequoia-pgp.org/status/ "Status")と言っているが，それからどうなっているのだろう。
