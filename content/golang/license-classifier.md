@@ -51,13 +51,11 @@ import (
 
 func main() {
     // Get the URL or path of the Go project directory from command-line arguments
-    repos := ""
     if len(os.Args) <= 1 {
         fmt.Fprintln(os.Stderr, "error: missing Go project directory")
         return
-    } else {
-        repos = os.Args[1]
     }
+    repos := os.Args[1]
 
     // Initialize the license matcher
     matcher, err := licenses.New()
