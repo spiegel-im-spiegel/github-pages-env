@@ -379,7 +379,7 @@ tag,count,means
 "pandoc",1,"Pandoc https://pandoc.org/ に関する話題で使うタグ"
 "rune",1,"Go 言語の rune に関する話題で使うタグ"
 "scp",1,"SCP に関する話題で使うタグ"
-"sequoia-pgp",1,""
+"sequoia-pgp",1,"OpenPGP 暗号化ツール Sequoia-PGP に関する話題で使うタグ"
 "swing-by",1,"宇宙探査におけるスイングバイ (swing-by) に関する話題で使うタグ"
 "tsunami",1,"津波に関する話題で使うタグ"
 "variable-bindings",1,"Rust における変数束縛に関する話題で使うタグ"
