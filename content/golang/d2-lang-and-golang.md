@@ -1,5 +1,5 @@
 +++
-title = "D2 言語と UML 番外： D2 機能を Go ツールに組み込む"
+title = "D2 言語と UML 番外 (1)： D2 機能を Go ツールに組み込む"
 date =  "2026-12-14T12:00:26+09:00"
 description = "自前の Go 製ツールに D2 のソースコードを画像データに変換する機能を組み込む"
 isCJKLanguage = true
