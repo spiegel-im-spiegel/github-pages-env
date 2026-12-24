@@ -21,17 +21,6 @@ pageType = "text"
 
 カーネルが悪いのか Firefox が悪いのか判断できなかったので，とりあえず逃避して [Zen] を入れようと思い立ったが，こちらは無言のまま起動する気配がない。
 
-{{< div-box type="markdown" >}}
-Ubuntu では [Zen] は Flatpak で提供されている。
-インストール手順は以下の通り（Flatpak/Flathub は導入済みとする）
-
-```text
-$ flatpak install flathub app.zen_browser.zen
-```
-
-[Zen]: https://zen-browser.app/ "Zen Browser"
-{{< /div-box >}}
-
 これはいよいよヤバそうだ。
 
 その後 Firefox をインストールし直してみたり Flatpak 版を試してみたりしたが，状況は変わらず。
@@ -117,7 +106,9 @@ firefox  162.0.2-1  9387  latest/stable  mozilla✓   -
 ```
 
 これで無事に Firefox が起動した。
-ついでに入れた [Zen] も起動した。
+ついでに入れた [Zen] も起動した[^z1]。
+
+[^z1]: [Zen] を使ってみた感想は「[Zen ブラウザを導入してみた]({{< relref "./trying-zen-browser.md" >}})」を参考にどうぞ。
 
 残る問題は Firefox 上で日本語変換（Fcitx5）が効かなくなったことか。
 これは，下手にあちこち弄るより，まともなカーネルがリリースされるまで保留した方がよさそうだ。
