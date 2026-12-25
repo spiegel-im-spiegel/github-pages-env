@@ -42,7 +42,6 @@ pageType = "text"
 | **Safari** | WebKit | Apple のブラウザーです。Zen とはエンジンが異なるため，表示や動作に差が出る場合があります。 |
 {{< /div-ai >}}
 
-
 ## Zen のインストールと設定
 
 [Zen] は Windows，macOS，Linux のマルチプラットフォームに対応している。
@@ -82,6 +81,67 @@ Firefox の日本語入力の問題が解決するまでの繋ぎと思ってい
 [Zen] と日本語変換（Fcitx5）との相性はとてもいいです。
 これもポジティブ評価のひとつだ。
 
+## 【2026-12-25 追記】 Zen を既定のブラウザにする
+
+私の環境の Flatpak 版 [Zen] は GUI 操作で「既定のブラウザ」に設定できなかった。
+この場合は，以下のコマンドで既定のブラウザに設定できる。
+
+```text
+$ xdg-settings set default-web-browser app.zen_browser.zen.desktop
+
+$ xdg-mime default app.zen_browser.zen.desktop x-scheme-handler/http
+
+$ xdg-mime default app.zen_browser.zen.desktop x-scheme-handler/https
+
+$ xdg-settings get default-web-browser
+app.zen_browser.zen.desktop
+
+$ xdg-settings check default-web-browser app.zen_browser.zen.desktop
+yes
+
+$ xdg-mime query default x-scheme-handler/http
+app.zen_browser.zen.desktop
+
+$ xdg-mime query default x-scheme-handler/https
+app.zen_browser.zen.desktop
+```
+
+起動確認してみよう。
+
+```text
+$ xdg-open https://example.com
+
+[2] Sandbox: CanCreateUserNamespace() clone() failure: EPERM
+```
+
+起動はできたが，変なエラーが出るなぁ。
+[Kagi Assistant] に訊いてみたところ
+
+{{< div-ai type="markdown" >}}
+Firefox 系ブラウザーは，プロセスをさらに隔離するためにユーザー名前空間の作成を試みます。Flatpak ではアプリ自体がすでにサンドボックス内で動くため，その追加の名前空間作成が拒否され，`EPERM` と表示されることがあります。Mozilla の Bugzilla でも，Flatpak 版 Firefox の起動時に同じメッセージが出るケースが扱われており，致命的なエラーではないと説明されています。[^1] Zen の Flatpak でも同じ警告が報告されています。[^2]
+
+**通常，この警告を消すために設定を変える必要はありません。** ただし，追加の名前空間分離が使えない状態ではあります。Mozilla の開発者による説明では，失われるのは名前空間による隔離などで，Firefox のサンドボックス機能全体が無効になるわけではなく，システムコール制限などは別に働きます。また，名前空間分離は多層防御の一部という位置づけです。[^3] Flatpak 自体のサンドボックスも，ホスト環境へのアクセスを制限します。[^4]
+
+[^1]: [1981001 - Flatpak Sandbox: CanCreateUserNamespace() clone() failure: EPERM](https://bugzilla.mozilla.org/show_bug.cgi?id=1981001)
+[^2]: [Doesn't start on Fedora 44 · Issue #14198 · zen-browser/desktop](https://github.com/zen-browser/desktop/issues/14198)
+[^3]: [1756236 - Figure out how to chroot/use namespace isolation in flatpak](https://bugzilla.mozilla.org/show_bug.cgi?id=1756236)
+[^4]: [Sandbox Permissions - Flatpak documentation](https://docs.flatpak.org/en/latest/sandbox-permissions.html)
+{{< /div-ai >}}
+
+と返ってきた。
+とりあえずスルーということでいいかな。
+[ぞーぺん][ZonePane]など，他アプリのリンクからの起動も問題なくできた。
+
+あと，起動した画面がこんな感じのシンプルな UI だった。
+
+{{< fig-img src="./little-zen.png" title="Little Zen" link="./little-zen.png" width="891" >}}
+
+Little Zen というらしい。
+ワークスペースとコンテナを選択してメインのブラウザ画面で開き直すことができる。
+これはちょっと面白いな。
+
+なお Firefox や Chromium に既定を戻す場合は，それぞれの GUI 設定でできる。
+
 ## ブックマーク
 
 - [【Windowsブラウザ】Zen Browserに乗り換える話｜AppGrove - アプリの並木](https://note.com/appgrove/n/na6022d9dddcb)
@@ -90,6 +150,7 @@ Firefox の日本語入力の問題が解決するまでの繋ぎと思ってい
 [前回]: {{< relref "./snap-firefox-crash.md" >}} "Ubuntu 26.10 カーネル 7.3.0-23-generic で Snap 版 Firefox がクラッシュする"
 [Kagi Assistant]: https://assistant.kagi.com/ "Kagi Assistant"
 [Zen]: https://zen-browser.app/ "Zen Browser"
+[ZonePane]: https://zonepane.com/ "ZonePane - マルチSNSクライアント"
 
 ## 参考
 
