@@ -617,6 +617,24 @@
     ]
   },
   {
+    "hash_id": "a3a6d3009a3d2b208c80dbb543fb2c41ff35d330",
+    "url": "https://book.impress.co.jp/books/1125101066",
+    "title": "Enshittification　エンシット化　なぜ、サービスやプラットフォームがクソの山になるのか - インプレスブックス",
+    "description": "囲い込みの構造を解明し、自由への道を示す",
+    "image_url": "https://img.ips.co.jp/ij/25/1125101066/1125101066-520x.jpg",
+    "image_path": "/images/thumbs/a3a6d3009a3d2b208c80dbb543fb2c41ff35d330.jpg",
+    "image_width": 110,
+    "stars": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "comment": "Cory Doctorow 著作 “Enshittification” の日本語訳。 PDF 版が出るといいなぁ。",
+    "release_date": "2027-02-17"
+  },
+  {
     "hash_id": "b814392d6be5cb7959000f17b9484358de2ce622",
     "url": "https://www.technologyreview.jp/s/386339/chinas-ai-models-have-trumps-ai-world-at-war-with-itself/",
     "title": "中国製無料AIモデル「Kimi」に揺れる米政権、対応をめぐり論争",

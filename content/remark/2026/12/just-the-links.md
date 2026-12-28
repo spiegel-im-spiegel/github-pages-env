@@ -100,3 +100,7 @@ Policymakers should move forward [strong antitrust](https://www.eff.org/deeplink
 [Kagi Assistant]: https://assistant.kagi.com/ "Kagi Assistant"
 [yomoyomo さんの記事]: https://yamdas.hatenablog.com/entry/20261228/just-the-links "電子フロンティア財団による「検索結果からAI要約を排除する」ブラウザ拡張 - YAMDAS現更新履歴"
 [Just the Links]: https://www.eff.org/pages/just-links "Just the Links – EFF's AI Overview Blocker | Electronic Frontier Foundation"
+
+## 参考
+
+{{< linkcard "a3a6d3009a3d2b208c80dbb543fb2c41ff35d330" >}} <!-- Enshittification エンシット化 メタクソ化 Cory Doctorow -->
