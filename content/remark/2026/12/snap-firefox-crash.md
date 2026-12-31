@@ -13,6 +13,19 @@ pageType = "text"
   jsx = false
 +++
 
+{{< div-box type="markdown" >}}
+## 【2026-12-31 追記】
+
+この問題は，カーネル `7.3.0-23-generic` に更新することで解消した。
+以下の Issue の末尾にも解消した旨のコメントがある。
+
+- [Bug #2193725 “Kernel regression: Firefox Snap 162.0 crashes with...” : Bugs : linux package : Ubuntu](https://bugs.launchpad.net/bugs/2193725)
+
+関係者のご尽力に感謝します。
+{{< /div-box >}}
+
+## Snap 版 Firefox がクラッシュする
+
 いやぁ，久しぶりに来たねぇ。
 
 朝 APT リポジトリを `update` したらカーネルのアップデートが来てたので更新したのだが，直後から Firefox が起動しなくなった。
