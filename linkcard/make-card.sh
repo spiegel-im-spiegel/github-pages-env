@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
-linkcard https://book.impress.co.jp/books/1125101066 --rating 0 --release-date "2027-02-17" -c "Cory Doctorow 著作 “Enshittification” の日本語訳。 PDF 版が出るといいなぁ。" --no-download-image
+linkcard https://gihyo.jp/book/2027/978-4-297-16145-3 --rating 5 --release-date "2026-12-28" -w 150 -c "第10版出た！ いつもお世話になってます。版元で PDF 版が買える。可能なら紙の本も手元にあると吉。"
+linkcard https://gihyo.jp/book/2018/978-4-7741-9690-9 --rating 5 --release-date "2018-04-19" -w 150 -c "若い頃，めっちゃお世話になりました。版元で PDF 版が買えます。"
+#linkcard https://book.impress.co.jp/books/1125101066 --rating 0 --release-date "2027-02-17" -c "Cory Doctorow 著作 “Enshittification” の日本語訳。 PDF 版が出るといいなぁ。" --no-download-image
 #linkcard https://www.oreilly.co.jp/books/9784814401949/ --rating 0 --release-date "2026-12-02" -c "<a href='https://d2lang.com/'>C4 モデル</a>の提唱者である Simon Brown さんによる著作の日本語訳。"
 #linkcard https://mochott.site/baldanders.info/mochott-zonepane --rating 0 -w 150
 #linkcard https://str.toyokeizai.net/books/9784492445006/ --rating 4 --release-date "2026-10-14" -w 110 -c "World Wide Web に関する Tim Berners-Lee の回顧録。 AI に関する言及もある。" # THIS IS FOR EVERYONE Tim Berners-Lee
