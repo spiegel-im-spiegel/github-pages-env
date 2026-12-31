@@ -80,7 +80,7 @@ CRYPTREC は毎年「[CRYPTREC Report](https://www.cryptrec.go.jp/eval_cmte.html
 毎度のことではあるが，道具はどんどん便利になっていくけど，人間というリソースが追いついてない感じがするよ。
 足りないリソースをさらに機械で補おうとして，滅茶苦茶になっていく。
 
-## 【追記1】米国政府の動向
+## 【追記1】 米国政府の動向
 
 国家サイバー長官室（Office of the National Cyber Director），NSA（National Security Agency），CISA（Cybersecurity and Infrastructure Security Agency）による共同声明が出ている。
 
@@ -206,7 +206,7 @@ The post-quantum algorithms we have are all relatively new, and therefore far le
 と書かれているが，ここは激しく同意で，いま慌てて格子暗号に移行する理由はないと思っている。
 まぁ，でも，備えだけはしておかないとね。
 
-## 【追記2】EFF の見解
+## 【追記2】 EFF の見解
 
 [p2ptk.org](https://p2ptk.org/) さんから EFF 記事の翻訳が出ていた。
 いつもながら有難いことです {{% emoji "ペコン" %}}
@@ -246,6 +246,33 @@ GitHub Pages による自動更新なので私が関与することではない�
 そうか。
 Web で PQC への移行が全面的に行われれば，古いブラウザや携帯端末では見れなくなるサイトが増えるのか。
 ハッシュ関数の危殆化で MD5 → SHA-1 → SHA-2 と移行するたびに適応できないアプリやプラットフォームが取り残されてきたが，今後似たようなことが起きるかもしれない。
+
+## 【2026-12-31 追記3】 NSA による追加の声明
+
+- [USG Follow-Up Joint Statement on Post-Quantum Cryptography > National Security Agency/Central Security Service > Press Release View](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/)
+
+民間部門向けの追補的な声明。
+以下の暗号方式について優先的に PQC へ移行するよう求めている。
+
+{{< fig-quote type="markdown" title="USG Follow-Up Joint Statement on Post-Quantum Cryptography" link="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/" lang="en" >}}
+- DSA (Digital Signature Algorithm)
+- Deprecated Diffie-Hellman groups (such as IKE groups 22, 23 and 24)
+- Elliptic Curve Pairing-based cryptography
+- Cryptography based on Prime Field Elliptic Curves other than P-384 or P-521 (such as EC DH P-256, EC DSA P-256, or Ed25519)
+{{< /fig-quote >}}
+
+{{< fig-quote type="markdown" title="USG Follow-Up Joint Statement on Post-Quantum Cryptography" link="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/" lang="en" >}}
+- Of the above, DSA, the deprecated Diffie-Hellman groups, and pairing-based cryptography are the most vulnerable and should be mitigated immediately by configuring or updating to approved cryptography, implementing other compensating controls which eliminate exposure to adversary attack, and/or adding layers of protection until full configuration or updates can be implemented.
+- Elliptic curve cryptography should be quickly transitioned in accordance with NSA’s CSA and guidance from NIST and CISA.
+- High-value assets and related systems should be prioritized over other assets, assuming algorithms and exposure are the same.
+- Along with algorithm brittleness and system value, prioritization should account for confidentiality risks to long-term sensitive data, keys underpinning trust infrastructure and authentication, exposure to adversarial attack (e.g., internet-facing versus internal system), and time to transition.
+{{< /fig-quote >}}
+
+NSA が特に移行を急がせている最初の3つは当然として，問題は「P-384 または P-521 以外の素数体楕円曲線に基づく暗号」だよな。
+うちも EdDSA（Ed25519）鍵はあちこちで使ってるので，来年の早いうちに移行を考えるか。
+
+でもなぁ PQC は微妙なんだよなぁ。
+特に OpenPGP あたり。
 
 ## ブックマーク
 
