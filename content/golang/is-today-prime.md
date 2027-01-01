@@ -326,6 +326,11 @@ $ go run sample3.go
 次に大晦日が素数になるのは2029年らしい。
 100年のうち12回起こるんなら，そこそこレアか？
 
+## ブックマーク
+
+- [GitHub - t1sk3/eulerlib](https://github.com/t1sk3/eulerlib)
+- [GitHub - h5law/primality: A Go library for checking whether an integer is prime or not, using either the AKS or Miller-Rabin algorithms.](https://github.com/h5law/primality)
+
 [素数の判定]: https://okumuralab.org/~okumura/python/prime.html "素数の判定"
 [素数の一覧]: https://ja.wikipedia.org/wiki/%E7%B4%A0%E6%95%B0%E3%81%AE%E4%B8%80%E8%A6%A7 "素数の一覧 - Wikipedia"
 [Go]: https://go.dev/ "The Go Programming Language"
